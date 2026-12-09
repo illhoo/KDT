@@ -1,10 +1,10 @@
 [
   {
     "country": "미국",
-    "title": "LA카운티서 공금 900만 달러 횡령 의혹…시 매니저 직무 정지 - 라디오코리아",
+    "title": "AI 열풍에 용접공·전기공 몸값 급등 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yMEJPZ29JZ1pWNnZsbzkzQm1Md2tWQVQtUExOYlJzd1V4OXpkNWZNNVVySHV3UjV4eENpLVF4YVBlVmR5elpDM3g3ekhwQWIxWXJ4UDBfZ1FTamswel93WENobXk?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 13:19:50 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uellHZXJMemk2TDBjNV9idzE5RUhkRmNFTThQdnBaMFFtcHhKaF82eFdDVW1Xei05YlVmTC1QbEVCbU4wSUFNUHR1YjBLdVJNZUViQXR6dU1xV0JFU1VqMHJXNkg?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 04:26:28 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -13,6 +13,36 @@
     ],
     "dup_count": 1,
     "_orig_id": 0
+  },
+  {
+    "country": "미국",
+    "title": "포스트 시리얼 22종 리콜…질식 위험 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QNm1YenJNa0xvLXFpWFpEUTlIendSMUF4d1FELWhKUERZSVlaNFYxV0FtX1I5NjFnM3QwRVoxYTdvX2VUcnJsdzhRNDA5YUVidlkyZU93cVBtWmI3UGpMVENyWnU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 16:12:48 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 1
+  },
+  {
+    "country": "미국",
+    "title": "\"하나, 둘, 셋!\"…홋카이도 눈길에 빠진 차 들어 올린 부산 사나이들 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZQVh6WHJJcUFwdmNKNXpERU16X2hyLTRmVlZGS2NFbDE3SXNCeGxVLUlOWlZHM0lSeV9wcjdYYW81bjMwSDRMR013a1lWRTBKT2FkM0ZrQUJYYlRhcVNGVDJ3MU8?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 18:02:18 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 2
   },
   {
     "country": "미국",
@@ -27,7 +57,7 @@
       "라디오코리아"
     ],
     "dup_count": 1,
-    "_orig_id": 1
+    "_orig_id": 3
   },
   {
     "country": "미국",
@@ -43,7 +73,37 @@
       "미주한국일보"
     ],
     "dup_count": 2,
-    "_orig_id": 2
+    "_orig_id": 4
+  },
+  {
+    "country": "미국",
+    "title": "연말 여행 떠난다면 23일 오후 피해야…항공권 700달러 넘을 수도 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3SEgxdHM0YzRDV2dpU0NQMzFPY0tLdWE4QVBjcmctN2t0S2paaVQ3Z2hTMGpyQWZFVkdidFV2cFZrakFwd0pZaDZNc1NlUXh3NUg2VEdTczNjVlJjRHJXZWZGTlA?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 13:37:11 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 5
+  },
+  {
+    "country": "미국",
+    "title": "아마존서 2천 400만 달러 빼돌린 남가주 전 직원 유죄 인정 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uVVhtR1NLU3dfX2FZaXpmWm1kQVI4VV9zX2ZyYlBkclBQM1RJblBvcF9sZTF0SWl6aUQ5aXFJOFFTaWFNWjZheUpybUE4UUhseDY4eXllWTVHMUhvOEUyVnhkYU4?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 12:22:34 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 6
   },
   {
     "country": "미국",
@@ -58,44 +118,14 @@
       "라디오코리아"
     ],
     "dup_count": 1,
-    "_orig_id": 3
-  },
-  {
-    "country": "미국",
-    "title": "연세대 남가주 동문회 창립 61주년…강형석 신임 회장 취임 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdmhtSHQtNzcyUXVpQlFuTFVVamtoa21KYTE4emhuOGlUUmdRMTNqc180emtLR19tY0FVZ2pOeDNxNnBJV3J4c3F5X2tNdFgyTmxYSWxxc192YThOTUVkcXBCWDE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 21:06:05 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 5
-  },
-  {
-    "country": "미국",
-    "title": "카스테이크 매립장 악취에 카운티 임시 대피소 개소…주 비상사태 선포 촉구 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41SDZ5VHNYWHYxZzc4ald1ekpCamdHUVNmVWh4MDgzRU5XbVhMcXNGSlRyWXpoX2hUenBvTmNvVmtNR0hPRFNpZmVBaWRYbjVaOU1yM0Y5NHZXR0h0ODVveUtGOFk?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 03:11:08 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
     "_orig_id": 7
   },
   {
     "country": "미국",
-    "title": "엘리뇨, 해안가 집 값에 영향 - 라디오코리아",
+    "title": "한국서 보낸 담배 119만 개비 압수…캠핑 랜턴·선풍기로 위장 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kUkFORmRJWFRpZm5BbXhlTmZFZFdVLWkyblkxdGc0dEtDb2JQZERqWjN0UnZzT2hxZnVldlVuNWs4dFJzRHpucUZBUk5mLUJVN3JrOUhQTWJjNENuYTFOV1FobHg?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 13:53:59 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpU2RyQU9YNURpOXpwWUpnS2laMXJJYjhNMjdsZXZkLWFmOFB3T0FXbVdKNGlBcnpVekFVdmVUQWh1ZlNMTFFmS0FlaE9VcXhLeTdINlJPaXJ1VUlMbVFtQnJnQkI?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 15:39:15 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -104,6 +134,51 @@
     ],
     "dup_count": 1,
     "_orig_id": 8
+  },
+  {
+    "country": "미국",
+    "title": "글렌데일서 메트로링크 열차에 치여 2명 숨져 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pLTYyelpsRzRzdFZldUF2X2ZrczN1bHJqRGdGN3kySFg4UlVaRUJPTV9VcmFrTmtrX2E1ZndEdDhIQlhORG1scHl3YVRUbE95MTZmbEZIa1BiOFVELVBiVTNmU0g?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 17:35:07 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 9
+  },
+  {
+    "country": "미국",
+    "title": "李대통령 \"바가지 씌우다 망해\"…광장시장 상인 \"굉장히 송구\" - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xM2FfMUc5ejJVVGRabk5ucW5oTEVFQXVadklzenFsQXpkNUozV0RoWjZFbmp1SVJFQktGTTdjQzc1UHVRX1Jpcm1EUW9xVGlnaVM2MV91aEVIVVZCYW1qQnpsa08?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 17:08:54 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 10
+  },
+  {
+    "country": "미국",
+    "title": "OC 물에 빠진 18개월 아기…뇌사 검사 놓고 갈등 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KcHF5VEdoUjkzVDMzNzVUd1dmMVMtc3pKOU93cE42TVhYdlM2R1hfVzFjRFpVdWVrVlJzdzBlRnRkTGpkbkhWY043eGZnMXN2aFFHRW9iOHlTWHZ4SDZSRlFLNGU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 22:06:28 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 11
   },
   {
     "country": "미국",
@@ -118,44 +193,14 @@
       "라디오코리아"
     ],
     "dup_count": 1,
-    "_orig_id": 9
-  },
-  {
-    "country": "미국",
-    "title": "캘리포니아, 내년부터 8~15세 부스터 시트 5단계 확인 의무 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOEdQZF9IWm1tN0FEMU9UN2xZVHh5Mkl0ZkxXOHZhbTJ2cjg2dGV4d3lxSWZEWFNhZ1dhY2NkSXpNWWowZnpKWUc0NEI0cG1kT3RwWnZVVTJ6VzZ5dmdmMU1uMFc?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 15:11:07 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 10
-  },
-  {
-    "country": "미국",
-    "title": "연방정부, UCLA 등 28개 대학 기숙사 인종차별 의혹 조사 착수 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XSVZKbjl0ZlBiN0FVLWRRSHMtMnotQ2hoUXNlbjhfSjJPZXVyTFBSYjJnSTB4WGRVQU80dzcwVDIwa0hCQ1FGbVF0SG1ZaUtBelFpZUphNE41eEdFeHV6eWJ4b2k?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 15:20:37 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
     "_orig_id": 12
   },
   {
     "country": "미국",
-    "title": "로스코스 치킨 앤 와플스, 파산 절차 속 전 매장 중단…창업주 10월 챕터7 신청·관재인 매각 추진 - 라디오코리아",
+    "title": "마그네슘 수면 개선 효과…과학적 근거 부족 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MUG4yRzJOdzA2U3YzcHhUVk5JZ2tfZ3hOdWRERkwzNlhqNUNVMWMyckVTVnNEUXJ1SFFadGZaUXROTklPWUttX1RjS1ZPRFg2U180YVpoS3hZSmQ0Q2Z1eWJuS0Q?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 20:07:50 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94ZHdhaVliNlZtR2QzSzJoWGFraGhZTG9uRXU5OVpYZG9pcUlOa0MyRm1obzlfS3J2Wm5qQjZMVmJKS0VNZnJ0ZTk3ZE5ScHRYQnV2bUNaaEdhVVhudW5QTEFlUjY?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 16:16:31 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -167,10 +212,10 @@
   },
   {
     "country": "미국",
-    "title": "LA 명물 '로스코', 50년 만에 전 매장 영업 중단 - 라디오코리아",
+    "title": "식당서 날아든 총탄에 하반신 마비...19세 청년 재활 중 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82RWF3cF93RXBwZFRfRURCUlJvMHZSbWxBRkFHZ2x5amtOeHNVazFmSmNNcGxLUDVHeEhYdWdrUFRrQUlST1NBazNtU0lBX1pRLXBfNUN2anRMWTdYTjFDdWFkNXU?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 03:52:50 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3UHd1bWlIWEdfTm1NWVpySVJ3X3BKUVliMG1LaDVxcjRKSHR3VWVDS3ktNEtpWU1RUHotNzZVSjR0UlE1SnhQbHFzSzlMaUE1YjBXVDF5TG1NZUJrOUJISGZvWmw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 12:57:15 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -182,10 +227,10 @@
   },
   {
     "country": "미국",
-    "title": "산불 피해자 보험금, 깎인 내역 공개해야…페레즈 상원의원 SB 22 발의 - 라디오코리아",
+    "title": "조윤희도 이혼 가정이었다..가정사 고백 \"父 이야기할 때 눈치..딸에게는 그러기 싫어\" - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VejEwYTViSHBJcWVSMkp2ek9wdTVuSnB6Yks5U2pVbFZKdmp6aVdtMzM2ei1kVnlHb3V6VXdpa3lSanBaUF9wdm1zNjY3V1R3blRiWWZwbTViT1NYbXNId0lCeUE?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 03:41:06 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UdFAxQkR4UnUwcWFod0MxS3RDeGhUWnBPZ2I2SmdzdzlVVDVRXzFnc2Y4TENuV2dQeFBSZ0ZnWlJWcDc3bmE1NlE5cC1ScHB4UjdRclNxcS1lZEt2NFRiQUZoUGs?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 18:00:39 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -197,10 +242,10 @@
   },
   {
     "country": "미국",
-    "title": "전도연, LA비평가협회 주연상 수상…이창동 '가능한 사랑' 작품상까지 3관왕 - 라디오코리아",
+    "title": "플러튼 'Food4Less' 폐점…H마트 입점 가능성에 한인사회 관심 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQQ1Jtb1YtM1RUZWpOQVVmYkRENFVqOXVCOV9oT2x2RlZTRE10aVFRYmhXTjVRMXZId1lOazFTMmJOaHJEeF9yM2xGYTFTcVpDZ0xsYmdocEY0S3B3QmxWQVJBTTY?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 04:28:55 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pYzVJV0VGaGJqZHp3Vk02aEo0QUFQMEpHNUQzZkl5NF9tcHo3b3pWcDZEcWE5Sko0ZnY4cEFscDN4ZW5lZkg5NTZHN2RJVlhkdGtVekhNNUttcWxlb3Y3NnNBN3E?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 20:30:22 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -209,21 +254,6 @@
     ],
     "dup_count": 1,
     "_orig_id": 16
-  },
-  {
-    "country": "미국",
-    "title": "토랜스 방위업체 하드리안, 의회 조사 대상에…트럼프 주니어 투자사 관련 자료 제출 요구 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvVTBER0xZUllub1ZoZmlGdGhrcGwwa2NaVDI0Y0xJaGR4N2ZYUWd4cGFwX1lrZkp4OWpqUTJrR1FEamxQV3RMZ1MzSkxwel9Bcno2ejlZSkpYNHlEV3lxZnp0QVA?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 20:40:49 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 17
   },
   {
     "country": "미국",
@@ -242,25 +272,10 @@
   },
   {
     "country": "미국",
-    "title": "코리아타운 410가구 아파트 대출 8,400만 달러($84 million), 12월 9일 만기…재융자 급히 추진 - 라디오코리아",
+    "title": "연세대 남가주 동문회 창립 61주년…강형석 신임 회장 취임 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBITGRZR25heXpIVXBoaFlSeDZaa0ZtNzZSbVhzdGZMVFhVcWJXdWp2UVRZT1BiWWJvQWc4MjZORjR0TXl0c2NmeGlCblZQOWs1Q2ZjX2JWNmRDWjRLekx5MDNNSGM?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:55:26 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 19
-  },
-  {
-    "country": "미국",
-    "title": "찾아가는 이 없는 사망자 2천277명...LA서 합동 안장식 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kQ3NMaDY3YUw2R2R3WkI2YkdsQjhwWWRvbEZNUjh0S3owdFREcWZtLUhzaXJOc0laSUVQbWxlUFUzaXptLWpkUG82UnNOdmZfcVEwUzZHOVdhelNqRUoybElMQV8?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 13:23:45 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdmhtSHQtNzcyUXVpQlFuTFVVamtoa21KYTE4emhuOGlUUmdRMTNqc180emtLR19tY0FVZ2pOeDNxNnBJV3J4c3F5X2tNdFgyTmxYSWxxc192YThOTUVkcXBCWDE?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 21:06:05 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -269,428 +284,6 @@
     ],
     "dup_count": 1,
     "_orig_id": 20
-  },
-  {
-    "country": "미국",
-    "title": "연말 팟럭 파티, 어떤 음식 가져가야 할까?…피해야 할 음식과 에티켓 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zZ1VPMWU2dVRobTEtNGhPckN4bjhnTWo3cUgtcTZoNl8yMDFJemZMZkZLV3hod28yR0ItSlJWR2ZCeHZHRHZ6VlNhelFXSnFPR0JqMkhZRXYyc1ZEZTMxSVhCUUI?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 16:43:52 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 22
-  },
-  {
-    "country": "미국",
-    "title": "역대 최강 엘니뇨, 내년 3월까지 지속 전망…남가주 폭우 우려 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfVEtDN3FkT2JZbEJsUFpwLW5RTTdmNm5IX1FCMWVlX210WUJfQ1lXdnFxRzNuWjlhd1h6SGRWU3YwM1c0Z0trSlhLUTlOWWhNVlhyWTZiUlVfc2VkSzdMR3JGQkc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 04:11:27 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 23
-  },
-  {
-    "country": "미국",
-    "title": "연말 보내는 데 1천 달러 넘게 든다…선물값만 591달러 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yRUtTNE9Ed2U1NE8wWUhEbTQ4RjJ1S2hpMHNEeEo2MzdvSkxkVVlWbnlUaTU5VGc2RHd1YUNxb1k0UDA5QVl3dUxTVTNmS2xoLXRxU3IyeWkweEdmU3ZvLWl0TGw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 16:40:07 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 24
-  },
-  {
-    "country": "미국",
-    "title": "'손흥민 침묵'...LAFC, MLS컵 플레이오프 탈락 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQNFoyMTc1cnNyM3JVVnFzRzRaME5IUGdDSEc3Tjk3eVVBRXZNMGVDQlpqbjdGdmpRb0thRlNsQUZyUTZHY25UU1JzWEtRRUgtanJ2NlBlS21ZYmZNM19OTFVBX3o?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 14:02:46 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 25
-  },
-  {
-    "country": "미국",
-    "title": "13세 소년 자살까지 유도...독일 의대생 징역 9년 6개월 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHck9hR2FfSkpZQmE0VXdqeEd6Y3hjaGhlNmFubndEVk9hNTNuU2Vvd1RoOE5OZFpweERTUE9WY1JUdDNIZmlac0EzNjhMRmlPM0FSX1dyVEVVWldmOGJ1R0hhODI?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 12:50:11 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 26
-  },
-  {
-    "country": "미국",
-    "title": "치즈스테이크 먹고 사망…진드기 매개 육류 알레르기 우려 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yQ0Z1X1ZQc3VzRDk2ekhISGJFaTdPcGx0cE9Sd21RSTUtb283QTRVZkpkd1JCVjBGYk1iS25abTAtV0x6RmFRSWhnYng2eHhldlRYaWJhRlU4aUxRNWhqZnB2aDQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 18:01:54 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 27
-  },
-  {
-    "country": "미국",
-    "title": "EB-5 투자이민 지역센터 프로그램, 2032년까지 연장 법안 발의 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44VFVxS2h0bVFnWGVBeWZPV1VURE16bkcxcDJCb2cxcWU0YVRzOUNJQk4wYjFLWTRjNVZiSXg1VERmenA5NTQzRm9LbHJCeWdSdkN4cGFNNEMwbVZmMzZNSE5WcnQ?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 13:12:35 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 28
-  },
-  {
-    "country": "미국",
-    "title": "젠슨 황 상원 청문회서 여야 집중 추궁…엔비디아 관련 조사 확대 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yX2ljeXk2SF9pTURrTlg5Vy1BSi1uWTBHVUdidG5ReEZfNV9NeXBjVTRFYWJRZmRMaWRYNG56V1JxVDZGUGJ6bFhkdFBqYUE5bXFwelF2NUFWbGYycDRWQUdjQXE?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 00:21:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 29
-  },
-  {
-    "country": "미국",
-    "title": "영어 못하면 위험한 운전사?…트럼프 정부, 트럭 면허 단속으로 5천여 명 체포 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsS2s4Q0VZNXNHelVuWWt5M3FKWlgxNnYyUWZCV1c2UU5xQkkwM1BQTzJKb0FuU0JRVzl3X0ZMUTJlOFk2RTJxZ3FoZ1VyZ05acHNqUnowblRhbTlBR0FSX1kzdEs?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 21:20:58 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 30
-  },
-  {
-    "country": "미국",
-    "title": "與, 8일 의원총회서 曺탄핵안 논의…9일 본회의 보고 가능성(종합) - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtR0Zubnc4alRoYlNSUlFReTJIWWp3cW5rZWxNMHlET3dTeDBLcUxJekM5WDl1YWx4MW9BdmFJNng4b2NCNDNNUW5HQS1mZjRXYUR2RVhtcTdLTGtMNGt4YXNBNjM?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 17:05:23 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 31
-  },
-  {
-    "country": "미국",
-    "title": "\"산타 지금 어디쯤?\"...NORAD, 올해도 추적 작전 돌입 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5eDk3T3dfNHE5SlBjLVlOZWNiZlZVR3hOWkV4U2ZiajNkbzEyem9IS3dGdFpTNUMxdVNiQm1haFpxSF80NnFYR1g5WG9pN0NXTXNuOWpOeExRZFRjTmZRbHhNbWE?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 12:33:41 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 32
-  },
-  {
-    "country": "미국",
-    "title": "오늘의 증권소식(12월 4일) - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lRnV2MEtncXRCVmZncDJZaFVqYjRWMFZNdllsdEt0Wm53Yk5fcV82c09mMzF4cUdDMExPbWhsNldhaEdEd0hIUkpPdGdEazNRdFA0SWg0RXd4OXp6dkxUc3p2QzU?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 21:35:03 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 33
-  },
-  {
-    "country": "미국",
-    "title": "테슬라·스페이스X 합병 협상 결렬…테슬라 주가 8% 이상 급락 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuR3hHa3N2b3NPdzNQUFNuZzNsNEZtS2ZPQ1hQemF1Z0VPMHE4cEJfMDBKQjhVQWt6Rk5paVB3LTlDNW1Va3VqdnNDWjBBYkpTWEhDMzV2V3VJRjNqaFB4ZkpJT3c?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 12:43:03 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 34
-  },
-  {
-    "country": "미국",
-    "title": "UCLA·USC 풋볼 플레이오프 동반 탈락…남가주 대학 모두 고배 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4NUdiSHBOeUlVX0xaVWlQa0l0Y1diUFBtX1p1VGpSUG9JcmNLVzlTZjNyU05NZ2d2NGt6WlVNWnBKbW5lRFlKOUZIYWV4T0xSZTBMei1LV3Y2NFNFWnRwVUZUU2Q?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:38:36 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 36
-  },
-  {
-    "country": "미국",
-    "title": "770억 신화 이철호 대표 \"재외동포 셀럽과 글로벌 커머스 도약\" - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13R3dJUU4xOFdBTHlKM0xfdXplaDlfQXMyVXUtWDNYSElKM1Rqck5lRWFKQ195N2htSUNBaml0d2tkQXNxbEoyVUQ5a0E5SUlQSmo0NjhpU0xoVjBQamg4?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 17:50:05 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아",
-      "매일경제 마켓",
-      "연합뉴스"
-    ],
-    "dup_count": 3,
-    "_orig_id": 37
-  },
-  {
-    "country": "미국",
-    "title": "내년 1월부터 적용되는 신규 법안 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54em1QN3p6ODNZV3pkWmJkbl9ELTdUSWpFU3h6cjN4QUQ1OGZscmpLM3N1SDk4OVRjZnJteGFHVmtiVkZsbmE0V3c1YXc1SUw5ajdhQi1HM2lBdUxhM24yalh4aV8?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:43:27 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 39
-  },
-  {
-    "country": "미국",
-    "title": "병원 청구서, 왜 병원마다 다를까 — 보험 있는 사람과 없는 사람 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82YlVoenpyTWx2Q21MOW1JZjlxUXctNUtyTUNNZUt1QnNrd21BaTlhSi02RU1qaERvcVJuZFJfeWhWNUpKWDRZaUh2U3NkSzdLb0hIY0UwanhpYzY5Q2UxQVJXNlE?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 01:43:19 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 41
-  },
-  {
-    "country": "미국",
-    "title": "헤지펀드들, AI 시장 혼란 커질 것 대비해 장기옵션 베팅 늘려 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lV3dyUzB1ZTk0RzVhUWpqZVNHblFCN1BNYnNieHp6VVU5YTM0bl8xbVNKeEctci1ncHE3LU1kYnZJMkZrbTVmcWFlcUl0dWwzWG8tY2dhd2M0RWE2LUZGUmM4QXk?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 17:12:32 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 42
-  },
-  {
-    "country": "미국",
-    "title": "뉴욕 지하철 집단 폭행 사망 사건에 아시안 사회 분노 확산…수천 명 거리로 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRDB6VTZWMnZxcG5hbndRcVBwWV9lZFFMVXhGdHVob1kyMDhtNHJMZlB3bXkwX093SzNIZnNOYVNJaGI3QzJrRGFiWVVyNEtlWnY0MDJQMWpBZ2JOTjZFTlBTc3U?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 13:36:30 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 43
-  },
-  {
-    "country": "미국",
-    "title": "CA 주 개표 빨라져.. 선거국, 개표 속도 개선에 지속적인 지원 필요해 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWmF3MTkxc0owLWhRYUhuUC1IU1dZb2JzcXJRRXlWdGs5Mk5wN0ctZWRCakJKLWgyUV9maUJrYVpDS3Q1VGV3eXF5bXE5TnlqOGphcFZjRDZiQlZkWVRuUXRWSlU?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 23:44:16 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 44
-  },
-  {
-    "country": "미국",
-    "title": "트럼프, 공무원 입단속까지…자신의 의혹은 놔두고 내부고발 통제 논란 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdXdjRi1YVHJxdnVrRjRXNjd4SGZOU1N2V0d1dEpLakpxWXMzLXd3Q09uZm1wWDVKdk8xZjkxQnVOSGpwcnB2a2hjWW1xVnVhNy1aTWZCVzNBam9CeXlPSWxPX1Q?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 23:23:14 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 45
-  },
-  {
-    "country": "미국",
-    "title": "벤투라 카운티 폭풍 사망자 2명 확인 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IOWlvTHRoVkVjR1M0S1VwODB2VTB1a2R6MXNNdnhoc3Bld2dsT1Y2ejZKdEJxM3pnSEpMTkxPWFh1V2dOS2MwYXE0NEw4eVd0MU05U211cVdKQVZPaGlPeElqQUs?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 08:24:49 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 46
-  },
-  {
-    "country": "미국",
-    "title": "행콕파크 고급 아파트 보안 부재…담장 넘은 침입자에 주민들 \"더는 못 참겠다\" - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Uam95dm53elZySy0weG9EV0xMb3ZBazVfYzFOV3JSZ2Z6b19UaW00bVhzb2Z2MnplTVVmYzh0VlRsZFNOOWUwZ1pBZDBVZHVtbkROTjRVWTd2ZFg2ajJuUGtDUjY?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 23:57:43 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 47
-  },
-  {
-    "country": "미국",
-    "title": "남가주 내륙 영하권 추위…OC 해안가 침수 위험까지 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZFE2bzR2RkRyTDk5YzJlal9CRWdmdWVfM3VQM1RRVGFJYl9fMXgtb3VCMF9zUHpRNk1oWVdnSjRZd3RXQmRFZ3dhOEhzX1hkeTl0SXJvcTlDS3loZUtuN1BNaE8?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 18:07:02 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 48
-  },
-  {
-    "country": "미국",
-    "title": "다이아몬드바 상수도관 파열… 대형 싱크홀 발생 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SSVRrQkhWZm85UFlXUlBJMVVyOXM3YXlFRlpRYzhwUEJhSXN6dktYUFpJUXpXei13TXdzdmt5M2lUSW1aU1VEb3EzTy1BLUJNMDhRdkE0dmxaV2tfUU16SENMMlM?oc=5",
-    "pubDate": "Tue, 08 Dec 2026 00:46:32 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 49
-  },
-  {
-    "country": "미국",
-    "title": "이롬 황성주 생식, ‘해밀리헬스’로 새 출발…홍삼젤리 출시 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tTDI0d1RfWGNzbU1LLUdtRjB2d3l5WVd1SnhRazF3VDE2T0dvUmtNa1RWeVdBejdwSVJFNHhxdm52YnYwdFVVem5UR2c5Nm9HR3JsX1pTYzVVTkJOOG9ybE13azE?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 19:53:53 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 50
-  },
-  {
-    "country": "미국",
-    "title": "전도연, ‘가능한 사랑’ 제 32회 트리틱스 초이스 어워드 여우 주연상 후보 올라 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00NktGQUkzbDZGaUh4V0x5a042dUFJMG1SVHFabHBWRUxqclU1RkR2REU0UU9jS011dmlTSmJpeExZTFctLUE1ZTRFMGpXYmVIN3YwdHUwZ2RzOEdUYkRKMTRLMVc?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 02:57:14 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 53
-  },
-  {
-    "country": "미국",
-    "title": "LA 고급 주택가서 잇단 침입 범죄…잠자던 주민 폭행당해 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BRlBxamY3ZzNVVEY1Q1cyb1Q3bW5yWjc0R3lpaWt0eG5BR2JvbEZ2S01qNWFZaWxkeDUybU9wdXFfZzRJd0RtSTVEMjAxM0xCODJIcWI3eTlMTldCdVVCenlIVEc?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 14:38:35 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 54
   },
   {
     "country": "미국",
@@ -705,14 +298,449 @@
       "라디오코리아"
     ],
     "dup_count": 1,
+    "_orig_id": 21
+  },
+  {
+    "country": "미국",
+    "title": "한인교통위반자학교 A A TRAFFICSCHOOL - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Za0Z2WUJnQzBHaWxUZFVUVXVoNUtYR0tBQm9lQ09TRnFvNlpJaE9OTW5rX0hTcHh6SlMyMnFkRi1lNjRhQ2NlUkJTc21wV2lXZUNiTTJ6RlI1NkpvUnJqQkExa0w0cGZNUGJV?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 07:03:31 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 23
+  },
+  {
+    "country": "미국",
+    "title": "KYCC, 제33회 홀리데이 카니발 자원봉사자 모집 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pdHY4VmpuQk1Lc3VLT2s5RHNxU3U3NGhnWi13RDN4ZHl4dFBGRlhTMlE5UVd1dVE5b1ZYZ3BCQ2lnZUwxODc4TnY4MDR6c2ZldVFfUXZ0TDZoeUQtQU9oM3NSQ0k?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 01:20:12 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 25
+  },
+  {
+    "country": "미국",
+    "title": "라구나 우즈 총격, '살해 후 자살'로 수사 — 여성 피해자 신원 공개 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITHg5cUlVNWFkZERlTnVJNTdnaVI5eGhoeTFaMjhDWEk4c2ZSTnk1bDBTZWFjNzJ2Yy1sVzZFV0FJSnVFbThnSGRTM3QxTE15bkRoaGJxbzdlMDg0OGVXV3Rmbk0?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 20:16:45 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 28
+  },
+  {
+    "country": "미국",
+    "title": "12월 5일 모닝 뉴스 헤드라인 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zNXVXRDhTaGhuRDlUMjhqS1ZQa1AxU1E4OURtRHhNWmh3T2FIRV9aY3RUMm9nOENXUVNtcVVjT040LXhFNzVnTzZFTnAzVlJMXzA0SDBjV0owMFR2TEhkT2EzdHI?oc=5",
+    "pubDate": "Sat, 05 Dec 2026 14:25:09 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 29
+  },
+  {
+    "country": "미국",
+    "title": "뉴욕 지하철 참변…한국계 스타들 기부에 중화권도 감동 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WNVY1QTdFMnc4cjYxVGVYVDRMck1PTmEtWEZPNEF0VnR2TENoTEs2UWJCSGx5T0kwZFZGVHp2Y0tzamVMRk1Tby1EeGdvdXpqRlNaYVFUY0kwd20ycVRjS0h5OFc?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 20:13:12 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 30
+  },
+  {
+    "country": "미국",
+    "title": "남가주 폭우에 노숙자 지원 요청 쇄도.. 전화 연결에만 최대 5시간 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EQ0lueU5RZ3FaMHRBekdQenBnZUZTRDdqaGZHQTJCQTJQSUJZRWdObDFkb0d3VzJUM0ktVndBUWZralo5SDRGc2s1VGJ1YkMyZ01wa0RTYmdTRlFKMjJrSmlRZnY?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 07:13:08 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 31
+  },
+  {
+    "country": "미국",
+    "title": "카스테이크 매립장 악취에 카운티 임시 대피소 개소…주 비상사태 선포 촉구 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41SDZ5VHNYWHYxZzc4ald1ekpCamdHUVNmVWh4MDgzRU5XbVhMcXNGSlRyWXpoX2hUenBvTmNvVmtNR0hPRFNpZmVBaWRYbjVaOU1yM0Y5NHZXR0h0ODVveUtGOFk?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:11:08 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 32
+  },
+  {
+    "country": "미국",
+    "title": "뉴욕 지하철 집단 폭행 사망 사건에 아시안 사회 분노 확산…수천 명 거리로 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xRDB6VTZWMnZxcG5hbndRcVBwWV9lZFFMVXhGdHVob1kyMDhtNHJMZlB3bXkwX093SzNIZnNOYVNJaGI3QzJrRGFiWVVyNEtlWnY0MDJQMWpBZ2JOTjZFTlBTc3U?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 13:36:30 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 33
+  },
+  {
+    "country": "미국",
+    "title": "미국 배달앱, 한국과 어떻게 다른가 — 수수료부터 팁까지 비교 정리 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zdmpNeTA1M3ktVVhyeDk0ZTNVSDVLUFdhZXlfVWlqUHhzNkFLbVlsVXdvNEY0bjM2ek5IcmprV2hERzdoWDF1cDNaWGJLWGVRX2R4YThxQk4tQ0pEVnBORmpSNTg?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 03:51:48 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 34
+  },
+  {
+    "country": "미국",
+    "title": "영어 못하면 위험한 운전사?…트럼프 정부, 트럭 면허 단속으로 5천여 명 체포 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsS2s4Q0VZNXNHelVuWWt5M3FKWlgxNnYyUWZCV1c2UU5xQkkwM1BQTzJKb0FuU0JRVzl3X0ZMUTJlOFk2RTJxZ3FoZ1VyZ05acHNqUnowblRhbTlBR0FSX1kzdEs?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 21:20:58 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 35
+  },
+  {
+    "country": "미국",
+    "title": "캘리포니아, 내년부터 8~15세 부스터 시트 5단계 확인 의무 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JOEdQZF9IWm1tN0FEMU9UN2xZVHh5Mkl0ZkxXOHZhbTJ2cjg2dGV4d3lxSWZEWFNhZ1dhY2NkSXpNWWowZnpKWUc0NEI0cG1kT3RwWnZVVTJ6VzZ5dmdmMU1uMFc?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 15:11:07 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 37
+  },
+  {
+    "country": "미국",
+    "title": "H-1B 배우자 노동허가 없애고 벌금 $250,000까지…하원 법안 발의 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MV0JPRGZzM3BGNFBuTXkzaUh6SWozeEYxWDlRNUltWks2dlBYRzVrTWFiRU13ZURwZ0U5ZmQ5UnZ1UnF2eU55eEpnNU11NzNwZ1oxWHpmRllvLWJESWpqRzFxRVo?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 14:51:24 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 38
+  },
+  {
+    "country": "미국",
+    "title": "오늘의 증권소식(12월 7일) - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xQU9GUERlWTVZMlZ3VkxGYkVCRmlhSXMxakRmRjl5bkxtOTlqQk1USFhCNTBfWGtCUXFKVHM1SGx2aWQ2SmdjODRGcUllUndTeGgwTE5jS1Z6MTViUDRV?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:05:55 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 39
+  },
+  {
+    "country": "미국",
+    "title": "미 이민개혁 다시 시동…불체자 구제안 탄력받나 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xUzVPS1JTMlJjTDBzYTJaMGxJcUI2VHFqY09RSTdBdmRKbXFBeGZVSVA1VEVXdFdRLXZtaUR3MVZzcGJNRU1PTkV3MXRSWjFBV3ZYZkdseVNjYll5dW4tMGZfMWk?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 19:49:17 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 40
+  },
+  {
+    "country": "미국",
+    "title": "LA 소방국 직원, 성폭행 목적 납치 혐의 체포 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16V1Frdlh5WkxTdTVsMTdHckVhZUs3UWNmMTdLTnVsaVhKSDdRUTVhUFpSalBmdkFZdlRNSjVPc2ZYLUlkMU96Q01XXzUwcVJ3czJzcXd1aS1iOGI4c1Nxc29BSHc?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 12:16:49 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 41
+  },
+  {
+    "country": "미국",
+    "title": "젠슨 황 상원 청문회서 여야 집중 추궁…엔비디아 관련 조사 확대 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yX2ljeXk2SF9pTURrTlg5Vy1BSi1uWTBHVUdidG5ReEZfNV9NeXBjVTRFYWJRZmRMaWRYNG56V1JxVDZGUGJ6bFhkdFBqYUE5bXFwelF2NUFWbGYycDRWQUdjQXE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:21:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 42
+  },
+  {
+    "country": "미국",
+    "title": "LA 저소득층 주민 — 대중교통 90일 무료 + 이후 매달 20회 무료 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmRVhsbHl4cDFOMjBRZUNPb0dSS0pQTWFpSV9GQ0RvS2hHN1V0bzIzcjg2Mjd5QzBCTHNsZlFBTnJnLW5lNERTWC12bXlidHlTWTFoMUgyckdYZWlQbnpPMTU0R1I?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 13:11:13 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 43
+  },
+  {
+    "country": "미국",
+    "title": "치즈스테이크 먹고 사망…진드기 매개 육류 알레르기 우려 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yQ0Z1X1ZQc3VzRDk2ekhISGJFaTdPcGx0cE9Sd21RSTUtb283QTRVZkpkd1JCVjBGYk1iS25abTAtV0x6RmFRSWhnYng2eHhldlRYaWJhRlU4aUxRNWhqZnB2aDQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 18:01:54 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 44
+  },
+  {
+    "country": "미국",
+    "title": "사우스 LA서 ICE 요원 발차기 폭행…요원 의식 잃어 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSHo3MXpVSTJyUk1fTG9hRXl3cEw5NDRsNFhOOFNDTC1rNktZZ3AtWUtQVFJtUVcyWnFnaU1GUW91QlY0am1YRksxb0pIZjhFUjRxOU5RQ2xBZUt5Rk9DOFp1dXI?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 18:47:56 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 45
+  },
+  {
+    "country": "미국",
+    "title": "테슬라·스페이스X 합병 협상 결렬…테슬라 주가 8% 이상 급락 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuR3hHa3N2b3NPdzNQUFNuZzNsNEZtS2ZPQ1hQemF1Z0VPMHE4cEJfMDBKQjhVQWt6Rk5paVB3LTlDNW1Va3VqdnNDWjBBYkpTWEhDMzV2V3VJRjNqaFB4ZkpJT3c?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 12:43:03 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 46
+  },
+  {
+    "country": "미국",
+    "title": "LA 벨에어 8천 800만 달러 대저택에 절도범 침입...3명 체포 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iM00tam1PV24wTTQxY1pwYW9OOUZrU290SHdDOXA3Y1NwVkswUERaZElxZEUzRTllTFpvSlFoZURiQS1PVERmeWh4ZFd1UWh6SGdJMlRKWjFLTG5uZmg0dXRDcHk?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 12:40:24 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 47
+  },
+  {
+    "country": "미국",
+    "title": "맨하탄 비치 인근서 또다시, 규모 3.7 지진 발생 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WMFU5emlWWGRYdjFrMUtqV2xHMFgzSGdmTGdWTTZtVGVzaW1VeFBhd2pnUzAtcGVxSktKdXk3X05LWV9HNjNBN2Z2RHJKOVRCWlhFOGk0YTkwejFQaDRzVDJIc0I?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:27:37 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 48
+  },
+  {
+    "country": "미국",
+    "title": "찾아가는 이 없는 사망자 2천277명...LA서 합동 안장식 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OLUxNekNwOXRZVHlObzVHRjRKc1R3Z1hndHdoODY0cTVuNUVTbzJyXzNqTkxwZmVuY0c1U1ZBYWVoMXZiN0xGN09mU2FyUXBYS29zaDVBNkxKTDNJUHJJ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 13:23:45 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 49
+  },
+  {
+    "country": "미국",
+    "title": "LA 명물 '로스코', 50년 만에 전 매장 영업 중단 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82RWF3cF93RXBwZFRfRURCUlJvMHZSbWxBRkFHZ2x5amtOeHNVazFmSmNNcGxLUDVHeEhYdWdrUFRrQUlST1NBazNtU0lBX1pRLXBfNUN2anRMWTdYTjFDdWFkNXU?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 03:52:50 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 50
+  },
+  {
+    "country": "미국",
+    "title": "트럼프, 공무원 입단속까지…자신의 의혹은 놔두고 내부고발 통제 논란 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tdXdjRi1YVHJxdnVrRjRXNjd4SGZOU1N2V0d1dEpLakpxWXMzLXd3Q09uZm1wWDVKdk8xZjkxQnVOSGpwcnB2a2hjWW1xVnVhNy1aTWZCVzNBam9CeXlPSWxPX1Q?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:23:14 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 51
+  },
+  {
+    "country": "미국",
+    "title": "LA 고급 주택가서 잇단 침입 범죄…잠자던 주민 폭행당해 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BRlBxamY3ZzNVVEY1Q1cyb1Q3bW5yWjc0R3lpaWt0eG5BR2JvbEZ2S01qNWFZaWxkeDUybU9wdXFfZzRJd0RtSTVEMjAxM0xCODJIcWI3eTlMTldCdVVCenlIVEc?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 14:38:35 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 52
+  },
+  {
+    "country": "미국",
+    "title": "토랜스 피자집 돌진 사고…어린 딸과 함께 있던 아버지 중태 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zY1pTRGo2OGNVME0yM2lSak8wa1MxcWYwOTV2YkdhSVdoczVFOVpFVklVa21JM09PNF9uTFBFZER4eDZQUm9FMWRqaE1YWW5mcFpidklXa3loVXlxVTNzc3pEalk?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 16:57:12 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 53
+  },
+  {
+    "country": "미국",
+    "title": "뉴욕 지하철서 숨진 중국인 요리사…켄 정 등 아시아계 연대, 모금 710만 달러 넘어 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WRjRiYTBUS04tQnZ2cm5JWmhRT1VjMHJQV1QyREplQnpXZ3VCejV0TzhESTdvY2d0REJHQ21LTGNucTJPTzFkaTRZd0JkWlY3NVI5YWZUSnV3NTYybkpFbVRCZ3E?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 18:35:38 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
+    "_orig_id": 54
+  },
+  {
+    "country": "미국",
+    "title": "전도연, LA비평가협회 주연상 수상…이창동 '가능한 사랑' 작품상까지 3관왕 - 라디오코리아",
+    "media": "라디오코리아",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQQ1Jtb1YtM1RUZWpOQVVmYkRENFVqOXVCOV9oT2x2RlZTRE10aVFRYmhXTjVRMXZId1lOazFTMmJOaHJEeF9yM2xGYTFTcVpDZ0xsYmdocEY0S3B3QmxWQVJBTTY?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 04:28:55 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "라디오코리아",
+    "dup_media": [
+      "라디오코리아"
+    ],
+    "dup_count": 1,
     "_orig_id": 56
   },
   {
     "country": "미국",
-    "title": "법제처 \"공소청·중수청법 신속 심사\" 직원 등 특별 포상 - 라디오코리아",
+    "title": "연말 보내는 데 1천 달러 넘게 든다…선물값만 591달러 - 라디오코리아",
     "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KMjhTaWZfWWJ6ZFdVSm4wQ3VJSWl5Q0FpRFNLdlJzQ1BKeGhRN21Ra29IdFczT3FETHdWSUoxQ2p3RkZHUmtaeUkybEpaMVRFclV3MThBNUtZUWVxYm9pM0t4NGU?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 17:10:27 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yRUtTNE9Ed2U1NE8wWUhEbTQ4RjJ1S2hpMHNEeEo2MzdvSkxkVVlWbnlUaTU5VGc2RHd1YUNxb1k0UDA5QVl3dUxTVTNmS2xoLXRxU3IyeWkweEdmU3ZvLWl0TGw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 16:40:07 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "라디오코리아",
@@ -721,52 +749,6 @@
     ],
     "dup_count": 1,
     "_orig_id": 57
-  },
-  {
-    "country": "미국",
-    "title": "오세훈, 상하이 임시정부 청사 방문…\"숭고한 희생 마음에 새겨\" - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BdjRnMHgxMjN2N2t2a1djOVhPUHZoZ1djOEtha0U0S215OFE5M3YtVXVnaFFUeks3QUxRVE44MFl6cGR6d2dTMkxPbDEwWXZhVHlkTkd4VVF4NEQtXzJrWXNrNG8?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 17:12:51 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 58
-  },
-  {
-    "country": "미국",
-    "title": "엔비디아 젠슨 황 범죄 증거 없다…연방 법무부, 청문회 후 입장 밝혀 - 라디오코리아",
-    "media": "라디오코리아",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90MHRyWUx4QU55TVFvSzBoSUFMOHdCNWhNLUtPNnRWWGltVGhMZndleTJ4OF85bEVMcExqTzI2NGhmWkV4bzNjQ3hINk5wT0tNQmdpb1A0aTAwa3pqTWtDNzhoUEs?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 17:06:29 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "라디오코리아",
-    "dup_media": [
-      "라디오코리아"
-    ],
-    "dup_count": 1,
-    "_orig_id": 59
-  },
-  {
-    "country": "일본",
-    "title": "宿泊時に旅券提示求めたのは「差別」 在日韓国人客とホテル側が和解 [兵庫県] - 朝日新聞",
-    "media": "朝日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xcUh1RjdKQk45MHIxbHZBanFQRXp5bzl0dVpfbGRMUDVmZ2lpV3Z5YW5nVm5RSWNsbzBpS0h4bDVrcFd3aXdWNUJqdUQzVW4wc01uZlZGM3dEaUUzRVFSSzNUYUJFNTg?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 03:49:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "朝日新聞",
-    "dup_media": [
-      "朝日新聞",
-      "Yahoo!ニュース"
-    ],
-    "dup_count": 2,
-    "_orig_id": 503
   },
   {
     "country": "일본",
@@ -796,7 +778,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 506
+    "_orig_id": 505
   },
   {
     "country": "일본",
@@ -811,7 +793,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 508
+    "_orig_id": 507
   },
   {
     "country": "일본",
@@ -826,7 +808,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 512
+    "_orig_id": 509
   },
   {
     "country": "일본",
@@ -841,7 +823,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 514
+    "_orig_id": 511
   },
   {
     "country": "일본",
@@ -856,22 +838,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 516
-  },
-  {
-    "country": "일본",
-    "title": "文筆家・伊藤亜和さんの大切な本 もうびびらない あの頃より強く - 好書好日",
-    "media": "好書好日",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByNDA3ZlFkVFpZWW4yTElIQVBzZ1VKLTZ3Z0ltNTRpYXdaWVoyMG9KZDY5VENweXpRZlZFbktUbnhmU1VQY3o1dTBrZ3JJTzhy?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 05:28:12 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "朝日新聞",
-    "dup_media": [
-      "好書好日"
-    ],
-    "dup_count": 1,
-    "_orig_id": 517
+    "_orig_id": 513
   },
   {
     "country": "일본",
@@ -886,7 +853,7 @@
       "やさしい朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 518
+    "_orig_id": 515
   },
   {
     "country": "일본",
@@ -901,37 +868,22 @@
       "やさしい朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 519
+    "_orig_id": 516
   },
   {
     "country": "일본",
-    "title": "子どものネット利用、保護者の関わり方は？ 有識者会議の骨子を解説 [SNS] - 朝日新聞",
-    "media": "朝日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtRFRlNGQ5RHVZY0ZfWFZVaUNNZlNOUFVOZFo2WFYta1dKS2RGR3ZlSGdHY04xemF6bWctbFpXeFl3eFdJamgwcVkyMmxLUlFxZ1JyT3hKSjFWaUowWE9QUHM3MndOZw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 05:00:00 GMT",
+    "title": "多文化共生や人権教育、学校のあり方を考えるフォーラムが大阪でありました - やさしい朝日新聞",
+    "media": "やさしい朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54aGlDNXRGelFqb2ktQ2RlejlnSnVlcERfVGJLY2RsTWFVbDlsQ28wNjUzQUtoMHFpcWdjTUI4VjdOYnpxMkxBQ3BNR3l0RGYwbkhfdHBlR2tSak5aLS1ZLUFrZEh3UE0?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 08:13:56 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "朝日新聞",
     "dup_media": [
-      "朝日新聞"
+      "やさしい朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 520
-  },
-  {
-    "country": "일본",
-    "title": "〈きょう34歳〉BTS・JIN、初のファンコンサートツアー完走！ 世界中のARMYが目撃した挑戦「#RUNSEOKJIN_EP.TOUR」の集大成とは - AERA DIGITAL",
-    "media": "AERA DIGITAL",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByRTZZc2pvLVhveWFJVnRUWXZ6MUNYZGljX1pjaUctMUdOTWtYWXNqX2pJNjFCcDVHZ2pjel9XSTBzQmdzT2hhSWVhSWtWWHdzbUlyOWpMd09iZw?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 04:00:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "朝日新聞",
-    "dup_media": [
-      "AERA DIGITAL"
-    ],
-    "dup_count": 1,
-    "_orig_id": 522
+    "_orig_id": 517
   },
   {
     "country": "일본",
@@ -946,7 +898,22 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 523
+    "_orig_id": 518
+  },
+  {
+    "country": "일본",
+    "title": "子どものネット利用、保護者の関わり方は？ 有識者会議の骨子を解説 [SNS] - 朝日新聞",
+    "media": "朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtRFRlNGQ5RHVZY0ZfWFZVaUNNZlNOUFVOZFo2WFYta1dKS2RGR3ZlSGdHY04xemF6bWctbFpXeFl3eFdJamgwcVkyMmxLUlFxZ1JyT3hKSjFWaUowWE9QUHM3MndOZw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 05:00:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "朝日新聞",
+    "dup_media": [
+      "朝日新聞"
+    ],
+    "dup_count": 1,
+    "_orig_id": 519
   },
   {
     "country": "일본",
@@ -961,29 +928,14 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 524
-  },
-  {
-    "country": "일본",
-    "title": "「レストラン運営学ぶ」インターンで来日したら皿洗い 女性が提訴へ [大阪府] - 朝日新聞",
-    "media": "朝日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1dHRLV2pKSDZwTFBKckg5Z1hWbnpRdXNiTThrYzdsSmltNFd2RmhlWFloRGQzZDFzSTFYZnNLXzRpQVVyalVBbThXWl9mMEk4eXpFckJ0N3Rpd3ZUUkVxOEhaY3AtUUU?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "朝日新聞",
-    "dup_media": [
-      "朝日新聞"
-    ],
-    "dup_count": 1,
-    "_orig_id": 525
+    "_orig_id": 522
   },
   {
     "country": "일본",
     "title": "インターンで来日したのに皿洗い ベトナム人女性が仲介企業など提訴 [大阪府] [外国人政策 高市早苗総理 自民党] - 朝日新聞",
     "media": "朝日新聞",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SczJCZGdKajRCaF9zd3pkR3JWSGt0Rzk0bWxLMmtQVDljOTNUU2ltUE82RkN0RXdIb09PU2ZVQ0RsQTNzekllSzhPdGVQU2J6WGpVUnhSZjFiaHhGYU1IMTNfUTRaMmM?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "pubDate": "Mon, 07 Dec 2026 09:42:55 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "朝日新聞",
@@ -991,7 +943,7 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 526
+    "_orig_id": 524
   },
   {
     "country": "일본",
@@ -1006,14 +958,14 @@
       "朝日新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 527
+    "_orig_id": 525
   },
   {
     "country": "일본",
-    "title": "「差別意識なくても結果的に差別に」 ホテル宿泊拒否で差別認定 神戸地裁 - 産経ニュース",
+    "title": "王さん「競い合うことができて本当に幸せ」と大打者を悼む 張本勲さんお別れの会 - 産経ニュース",
     "media": "産経ニュース",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4NllOUnBNeGU1LTAwc1lPUnNoRVBvcExpQVRxVmx3WTJQZkJrN2tDckxfX2FyV1JxV0UyQnhnQmp2V0sxV1FJVHd4NzNzZ01ya3FCYUNidlJxLWtjMGo4TE83Z3NsRkdCbXAyUnFVNkE5djZ3NHc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 06:48:55 GMT",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuS08yTzUyLWJmNzJjMjVyVkpDRUVMY1ZGek1yODVvZVRzd2ZKeWRZMFVzaEdocmowRjlrVFBvS2ZOdGplQi1hamZLVzRMQk42ZHlnOExicU8wUWlSWXNGZmZadVJXWHhOeGJpaktDVHFCMzJmbFE?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 08:21:08 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "産経ニュース",
@@ -1021,21 +973,26 @@
       "産経ニュース"
     ],
     "dup_count": 1,
-    "_orig_id": 531
+    "_orig_id": 529
   },
   {
     "country": "일본",
-    "title": "【Z世代向けトレンド調査（2026年下半期）】グルメやアイドルなどのトレンドは？これから流行るのは「bump」「ピックルボール」など幅広いジャンルに分散（15～29歳の若者600人に調査） - 産経ニュース",
-    "media": "産経ニュース",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tZnJnMHBTNm1LTUNYOW51bVkwcEVwRFdRTWJqWkNiN0pNdWhKY0NOWV9mME1rek5FaWhCMHFRZHNLVFNqMC1jRTIxb21PRUNLSmMyMmhIMERBS1pnMHI0REZlVzZkbnhZNmdpMTVVSzFFekpTWHlXZVRVcw?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 04:00:00 GMT",
+    "title": "在日韓国人不屈の生きざま知って 東京で張本勲さん追悼展 - 47NEWS",
+    "media": "47NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XSk5YeEtBb0hlaU1sRGxNcWlyLURhOWhXcEZfeXNmSXBKWnA0VEQxenFoLWVhRXNESlhraXBHQl9iU1VLbzRZTmlIQQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 05:41:00 GMT",
     "old": false,
     "date_unverified": false,
-    "feed_media": "産経ニュース",
+    "feed_media": "일본 광역",
     "dup_media": [
-      "産経ニュース"
+      "47NEWS",
+      "西日本新聞me",
+      "日本海新聞",
+      "南日本新聞",
+      "Yahoo!ニュース",
+      "Excite エキサイト"
     ],
-    "dup_count": 1,
+    "dup_count": 6,
     "_orig_id": 533
   },
   {
@@ -1053,43 +1010,22 @@
       "ライブドアニュース"
     ],
     "dup_count": 3,
-    "_orig_id": 535
+    "_orig_id": 534
   },
   {
     "country": "일본",
-    "title": "在日韓国人不屈の生きざま知って 東京で張本勲さん追悼展 - 47NEWS",
-    "media": "47NEWS",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XSk5YeEtBb0hlaU1sRGxNcWlyLURhOWhXcEZfeXNmSXBKWnA0VEQxenFoLWVhRXNESlhraXBHQl9iU1VLbzRZTmlIQQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 05:41:00 GMT",
+    "title": "『由煕』と『ホルモン』の間で在日コリアンの心を考える【寄稿】 : 社説・コラム - ハンギョレ新聞",
+    "media": "ハンギョレ新聞",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sYVZZSXBCSHJqU2pSNnpqdW5uWnVzX3pXZGpJd004XzRacFZ5R1RleHg1YktiNzZpcDlwYTl0c2NNOFJkUEFiNWEyOFBvOGV1a0RfMjkzcG0yRXhU?oc=5",
+    "pubDate": "Sat, 05 Dec 2026 00:33:00 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "일본 광역",
     "dup_media": [
-      "47NEWS",
-      "日本海新聞",
-      "西日本新聞me",
-      "静岡新聞DIGITAL",
-      "南日本新聞",
-      "Yahoo!ニュース",
-      "Excite エキサイト"
-    ],
-    "dup_count": 7,
-    "_orig_id": 536
-  },
-  {
-    "country": "일본",
-    "title": "在日韓国人への宿泊拒否を謝罪で和解 地裁「善意であっても差別」 - 毎日新聞",
-    "media": "毎日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVWx5MlczSHkyWXVVXy0yZ283VnhEdDNRSkFmVGFfcGtIcUtoWnJrSXA3M01EWE5jcTdudHNJMnJPTW92Wld0b3hlNmtobEpnWlFla0NTVWRLVm5EWmV3RHZtUTVvOXU1?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 10:36:21 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "일본 광역",
-    "dup_media": [
-      "毎日新聞"
+      "ハンギョレ新聞"
     ],
     "dup_count": 1,
-    "_orig_id": 537
+    "_orig_id": 536
   },
   {
     "country": "일본",
@@ -1106,22 +1042,7 @@
       "Excite エキサイト"
     ],
     "dup_count": 3,
-    "_orig_id": 538
-  },
-  {
-    "country": "일본",
-    "title": "『由煕』と『ホルモン』の間で在日コリアンの心を考える【寄稿】 : 社説・コラム - ハンギョレ新聞",
-    "media": "ハンギョレ新聞",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sYVZZSXBCSHJqU2pSNnpqdW5uWnVzX3pXZGpJd004XzRacFZ5R1RleHg1YktiNzZpcDlwYTl0c2NNOFJkUEFiNWEyOFBvOGV1a0RfMjkzcG0yRXhU?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 00:33:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "일본 광역",
-    "dup_media": [
-      "ハンギョレ新聞"
-    ],
-    "dup_count": 1,
-    "_orig_id": 539
+    "_orig_id": 537
   },
   {
     "country": "일본",
@@ -1136,7 +1057,7 @@
       "KORIT"
     ],
     "dup_count": 1,
-    "_orig_id": 540
+    "_orig_id": 538
   },
   {
     "country": "일본",
@@ -1149,13 +1070,11 @@
     "feed_media": "일본 광역",
     "dup_media": [
       "Yahoo!ニュース",
-      "au Webポータル",
       "ｄメニューニュース",
-      "ライブドアニュース",
       "Excite エキサイト"
     ],
-    "dup_count": 5,
-    "_orig_id": 542
+    "dup_count": 3,
+    "_orig_id": 539
   },
   {
     "country": "일본",
@@ -1170,39 +1089,7 @@
       "Yahoo!ニュース"
     ],
     "dup_count": 1,
-    "_orig_id": 545
-  },
-  {
-    "country": "일본",
-    "title": "宿泊時に旅券提示求めた対応は「差別」 在日コリアン女性とホテル側が和解 神戸地裁（神戸新聞NEXT） - Yahoo!ニュース",
-    "media": "Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WNktISlNUeUtvRjlqVTM4cTZyb0J3aVc4U3dsNWtuSmtyZFhjSVU1dGdHd2xsSkt5RTNNczZaQ21YZDd0czR1VUpsV2daTmJ0akNfNUhpTEs0V01aTUFuM3BzQkswbzRzRnVSTUcyREdnNFVicWxaYTRqNWlpWms?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 11:40:10 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "일본 광역",
-    "dup_media": [
-      "Yahoo!ニュース",
-      "47NEWS",
-      "Excite エキサイト"
-    ],
-    "dup_count": 3,
-    "_orig_id": 546
-  },
-  {
-    "country": "일본",
-    "title": "在日韓国人女性に対し「日本名なら泊まれる」は差別 神戸地裁で異例の和解前文読み上げ（小川たまか） - エキスパート - Yahoo!ニュース",
-    "media": "Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWFSV2RpdG1KdVhiQ2hBNnctMHFFSHFpRHpIczlyQm4yME41SzgtRlFPYXNGckgyNDR6emV6SEFIVC03Ny0tSUFYVnVvTmNXS2Q1RndLYWYyclAzRUhKN18xYWJPQUhHMHhfRmk0N05rZkpZa2duX0VSbTI1SElDLW5NQTlET1J6?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 11:43:56 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "일본 광역",
-    "dup_media": [
-      "Yahoo!ニュース"
-    ],
-    "dup_count": 1,
-    "_orig_id": 547
+    "_orig_id": 542
   },
   {
     "country": "일본",
@@ -1217,7 +1104,142 @@
       "カナロコ"
     ],
     "dup_count": 1,
-    "_orig_id": 551
+    "_orig_id": 550
+  },
+  {
+    "country": "일본",
+    "title": "2歳の韓国系女児、顔を拳で「ドン」…黒人男性は立ち去り際に「ニヤリ」 - 매일경제",
+    "media": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyQW1hNUp3bjdCTThnZThnYVFDeW00a2xsWGtSdWRmUFVLR2tpVDA2WldQaTl5ZEZ6OGZGZU1Wd1dFQjczQ3RjWDdJam00Q0FQVkE?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 09:12:37 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "매일경제"
+    ],
+    "dup_count": 1,
+    "_orig_id": 552
+  },
+  {
+    "country": "일본",
+    "title": "【下赤塚】リニューアルオープンした韓国系デザートカフェ「MIJI CAFE」に行ってきた！ - いたばしTIMES",
+    "media": "いたばしTIMES",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nc2FweC0xRC1GRU5PUFlrSTJVWTlDNnNIUXo1b3o0TUp1RDJmOUJnYTgxSjlfbXYxYnF6UVlVVU11MFlfMVJMVXNoWUtab294Sm1mMVo3TTA3TW90ckJyX2hQdXJydw?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 21:11:08 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "いたばしTIMES"
+    ],
+    "dup_count": 1,
+    "_orig_id": 553
+  },
+  {
+    "country": "일본",
+    "title": "米国の大物を追及してきた韓国系元検事…ジェンスン・フアンにもメスを入れるのか - 매일경제",
+    "media": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BaHVKTFpCWFc3UnBIWFBpVG8zbmZNZ1dQTzZzZmc5UW9CUTRCamN0bXVCc3BZdE5GRkRIMjgwNzdfTFNqMGs4RV9RSUdhQzg?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 23:58:08 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "매일경제"
+    ],
+    "dup_count": 1,
+    "_orig_id": 554
+  },
+  {
+    "country": "일본",
+    "title": "韓国系アンディ・キム「米国は韓国に搾取的政策を展開…投資を求めながら関税で足かせ」 - 매일경제",
+    "media": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ1BMaTFGSVdsaDRFNmtpS0FJYk9VWHUyYVVOVWRKS3dkQVN0LVJZa3ZBNHdxdExLYkx6OGJsNHVDM0lfLXhMWnV6VGtMTTQ?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 06:37:12 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "매일경제"
+    ],
+    "dup_count": 1,
+    "_orig_id": 555
+  },
+  {
+    "country": "일본",
+    "title": "在日韓国人不屈の生きざま知って - 長崎新聞ホームページ",
+    "media": "長崎新聞ホームページ",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWk1FN2JnUDQxb28zalBKeVVPMGtkYmE3XzducDh5Vy1zVTBMRWNLRzFLYWNHQU1CdTlSRk9QNHFjM0F2MXhfMDNvN0k2M3ZqNEwyaUNlX1hGT0Y5Xzd6SWZmUHUxaUkxeHlPMnpuZEI4aGFiOEt5RndCY2k2VUJMd21LTQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 05:41:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "長崎新聞ホームページ"
+    ],
+    "dup_count": 1,
+    "_orig_id": 556
+  },
+  {
+    "country": "일본",
+    "title": "アジア系憎悪に立ち向かう韓国系米国人…125ドル「愛のカルビ」完売 - 조선일보",
+    "media": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU5jVERNeE5DNjVZY3hUbElDZjNnRTFXYmkzR1R4VUJMcl90Z09BYm41c09MRUtzazRwMVdXX2lSX2E0OVk0VGU5VzFuNnV3MGg5MVEyRnVwUWFiZVRHRHRWVzFFS3dvWF9EX01WejRESVdSSGFXYlYyWkFoeE1LYVVZNS1UVzR2?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 19:30:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 559
+  },
+  {
+    "country": "일본",
+    "title": "クオモ氏辞任に追い込んだ韓国系元連邦検事、今度はジェンスン・フアン氏に照準 - 조선일보",
+    "media": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWTlPWW9YLUsyblNsZlJWc3FrSTJKMTVTYUpmTGwwYUxJV3RpZllJVGpQcUxNcEZ0S1VKR0l2WlFVNFhiZVNuNWxDdFhheUcxMzZOMEZpTTYtQ1NvSmJzUVlCNnFLYURzTnEwM1RhQTRlUGRTdkFyalR1NWhWc2ozWlk3QVBuQlY2?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 06:27:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "일본 광역",
+    "dup_media": [
+      "조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 566
+  },
+  {
+    "country": "캐나다",
+    "title": "[밴쿠버 조선일보][교민단신] 한인회 3·1절 기념행사 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
+    "media": "밴쿠버 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY2EyTHFHYlo4RW1nY2I5OWt5VXZXV2Z0MEdtTzVFdFQxQzdVYTNkU1Bvc3cxM3lHWmpxdDdfYmp6dFdidW9CYjFsXzAtNm9LeWNyaG9RNHc0TzkwOGNxTktTaFlKY3RLTVZHaUJtX0gyd1MwalNiRElOdENoZDNRcGpoMGFKXzNESXhzRGhVU3NXSjNXT2NfYU5Eb3BXVVFIaXBpeTduWDZmTjhjYUZKVFpCeDdYZw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 21:44:34 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "밴쿠버 중앙일보",
+    "dup_media": [
+      "밴쿠버 조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 677
+  },
+  {
+    "country": "캐나다",
+    "title": "[밴쿠버 조선일보]간 큰 절도범들, 룰루레몬서 10만 달러 상당 물품 훔쳐 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
+    "media": "밴쿠버 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0FYaTJYWkl4Ulc0S2J3eG9acnJYN1BhUWM4ZDliazFCc2pFVV85Q3RfOG1MZm1uY3FyLVYzcm5nRVExXzBESUJhMm5PdmdzSGJyYi1LcUZXNW5zeVNDMFNNNEZtX0ZMem1sSDJNVXNURncwZTBMZWUtZnFTQ0tEVWFKMl85dlQ3bEhR?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 17:23:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "밴쿠버 중앙일보",
+    "dup_media": [
+      "밴쿠버 조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 678
   },
   {
     "country": "캐나다",
@@ -1232,67 +1254,7 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 683
-  },
-  {
-    "country": "캐나다",
-    "title": "[밴쿠버 조선일보]밴쿠버시 재산세 10.5% 인상 추진 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZE84bWVUOWY1T3JSTmRfRzc1NEJRSlZGanpadFg5UGtvOVBIdlhlQzJCbTUwenNLMExrQl9hOC1iSk1tTjI3b3ZpWTIzU2JkaUFYc1g0NXVrUjFBcHpsb0lzVG1tZFpmOFhORTZfRDBYT2hQUU9ENGFsVnBkMWZkaEloU1IyZlZxTkFj?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 20:37:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 685
-  },
-  {
-    "country": "캐나다",
-    "title": "[밴쿠버 조선일보]치매를 앓은 어머니를 바라보며 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVTBKejJVV1hrVnc5T2VmelRrMm1fd0VJYmRhOTBGSlBnLWV3UDVPWlc1a1UyU2ZnbFhkZVBNcWdwTmFEX3MzVHdDT3NoT2xqa3FSUXFyR29Kc1pvQjVNT09MUVd5LVV2RWRtYjdGWjlLWWw5U3BqTjR2aHpxVk55NnlXZFZxRTQyTjkwLTU2RV9JdmlzcXc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 19:05:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 686
-  },
-  {
-    "country": "캐나다",
-    "title": "[밴쿠버 조선일보]반려의 의미를 생각하며 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XV2FQeDZTcEtlcmtDdWkzb3Bwbks3eWNUSFBaaE5ET1A5MTJFdm5qMnRtOWRtSV9lNm5TYzNfX01ncVctSmJmTGgtMS1TZmlpNjh4Q1gyVWJuMl9RTThhY1RIaFNEUm91RUlZcy1lV1k5X0dXY0JRdVhMMm4xRDQ?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 23:17:57 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 687
-  },
-  {
-    "country": "캐나다",
-    "title": "자동차 매매 > 2017 BMW X3 AWD 4dr xDrive28i - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44dkFSUVZ3dDdrczVVclU0MWxGaFFYNzdfS2gxRU1CTXJtbkM5a2FiWURnNFJHbHBydDg3YTU2OVpsTmhOWDVDNVpEd1d3emF5RHJVX2s4Ym5DUDdjam44UzZ0ampvejg3TURBSy1kWVlBV0EzRU5McWxhdjJ5dw?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 23:45:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 688
+    "_orig_id": 680
   },
   {
     "country": "캐나다",
@@ -1307,14 +1269,14 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 689
+    "_orig_id": 684
   },
   {
     "country": "캐나다",
-    "title": "메트로 밴쿠버 부동산 현황 11월 - 밴쿠버 조선일보",
+    "title": "우주를 보는 ‘눈‘ 100배 커졌다 - 밴쿠버 조선일보",
     "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMNW5uRmJrZDlLNC1ZRjhfNS1haEhwbjlTTWFlSXRDTXlvc1BaallvNWVCbXFfbXhKdDcyWkd5X0Vtd05hWXYybkJZZmxjWTRCQkk2ZnFMSnR0bFNUWEhXVkxUNEZZcVY2VEMwM0NGdVFGMnVhZ3JPWlpXdkE0UQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 18:10:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1BFMXFkeHphQ3llVmZNY3ZzZmtDeEc5ZzRONXIycDRpd2pVMVFOdF9EdVpvWkNRUENaQmxVLUduYU1zRDc4aU5Ib3E0dHdJMXRuT3E4SG9FdDZjcENlSENYNUtyeUtfYlNDVi1JejdQS0EzZ1FRTnBsZEJBWTdBLUZRNGZjcnlsdG1F?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 01:04:00 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "밴쿠버 중앙일보",
@@ -1322,14 +1284,29 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 691
+    "_orig_id": 686
   },
   {
     "country": "캐나다",
-    "title": "[밴쿠버 조선일보]암울한 시장 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
+    "title": "사고팔고 > 중고 Yamaha Clarinet (클라리넷) 악기 - 밴쿠버 조선일보",
     "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnk2UlhBdVNiOHo4R3d5RVVzTjZWR211WE1tb2F6a2RPQjR0TGh5eUp3cnBQaGhOdUplRXgxWlRWMWp0VjJEbGJ5RWRJN3Mzek53SGtiVTFRSndpdWw1cHZFaHhiU2VuRmV4enZtMHJPUjZqWFc4RVNUblFSQ1BpWWFoVmRXc1ZRcVNNM05MYmtXdnJzdHc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 19:04:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlSGN2d1JhMnZTZ3VLd3BTYTNfSng2azk3TDVjZ3ZNSzVIN2NsZGZVQnVXWWNrTVNsdC1WOUtITl9ZTlFvQWVoMnZvNzdNQUJpdEZBMzBoMV93aVp3LUlFLURWZUY5X0MyWUx5RTMzV2pab29HLXVQSTYySTA?oc=5",
+    "pubDate": "Sun, 06 Dec 2026 00:11:54 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "밴쿠버 중앙일보",
+    "dup_media": [
+      "밴쿠버 조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 687
+  },
+  {
+    "country": "캐나다",
+    "title": "[밴쿠버 조선일보] 위험관리도 운용의 일부입니다 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
+    "media": "밴쿠버 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelo2LWNHYndoajBreW92Q0pZaDg0MUktemJnUzBOS3ZkRTZ5NC13cEFicDJtZmEtTnVMbUNBMmpMdTU2cXVaVHh0NUszbmRpM0RNMUQ5TmI2M3VxaXo1bUo4T2RCN3hJR3F5anZ3UlRXc1VmM1ozT2hza1QyVG1VU3JseFBZakZybjZtZENGb0NOVDZpOWRUcHFn?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 20:51:39 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "밴쿠버 중앙일보",
@@ -1341,10 +1318,10 @@
   },
   {
     "country": "캐나다",
-    "title": "BC주 학자금 대출 지급 차질··· 공립대 학생들도 영향 - 밴쿠버 조선일보",
+    "title": "[밴쿠버 조선일보]2027 캐나다 학생비자 40만3000건, 유학생 감축 기조 속 주별 배정은 동결 | 밴쿠버 뉴스 - 밴쿠버 조선일보",
     "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV2IzRDU3djdNVi1MY3pzMjNva0gzQzRHOEpBb2lfdnZGaG1KSDM5ZURVUjlBZ2xTc3RuY3RUbnJuOXRVYzIwamRTWnFRdDJ5cmNyczhLVHhkUGVLZ1p3V2hCbVFfY2lCYkIxT0haM2ZULUtPLU1YZWhFNWdMS0dZWDBUeW1FRWRCYmc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 21:41:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ1JOZWcwVGZPMTVqenctUlA3VUxYbGpLTGx5ZDFDT2JSd0tSYVZGZ1REeFpYclRhdjlDZDhEaFFmQnJwWGhobmFDV0s1aE85azR5WXBFT2pkZTNIT3V1cFZsY3hUdGRuRG9DY0NIYVU1Q3RyRWlTUy1aZ0pydk9wa0Q2YXFIQ3FpRVdBRGloLVRIZjQtdFE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:42:00 GMT",
     "old": false,
     "date_unverified": false,
     "feed_media": "밴쿠버 중앙일보",
@@ -1352,22 +1329,7 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 695
-  },
-  {
-    "country": "캐나다",
-    "title": "[강사 모집] 학생과 함께 성장할 선생님을 찾습니다 | JM Education Langley - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUS2JwZjRyZFJJY2xkMGJNR1lhbWUxX2lpN0s2VllWVFg2NnFuenFxeEpXbFJBSUZDQU9MVG0zbk11ZW52YjNxbWcwQU1jN1Q0blFQMFdWQTNYR0ZSUERId0Z3d0hDY01odUZGSzFLblo0TVJTbGc?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 03:30:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 702
+    "_orig_id": 693
   },
   {
     "country": "캐나다",
@@ -1382,37 +1344,7 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 703
-  },
-  {
-    "country": "캐나다",
-    "title": "학원/튜터 > [현직 IB 수학교사] ✏️9학년 경시대회반 · ✏️Pre-Calc반 · ✏️IB반 모집 - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tbXFCOGJpWS1kVUVfTTFXclpyZG4xbERSTGpJeEpWWUE3WDBaVHFjdzNGQlhicnRXQmRBaVFzN3VvZWRWd2wxa1pibUd0NTY2VmxKTktfVkRGQWdrb2xqQUVLY2FMQ2xyNzFaUUQ4dHlqcktULUFBMg?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 07:12:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 704
-  },
-  {
-    "country": "캐나다",
-    "title": "[쿠쿠캐나다/동서전자] 쿠쿠밥솥 동서전자에서 인재를 모십니다(기술, 판매, 배송 및 창고관리) - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hUDM5Y2x3Z2YtNTYtTFgwS1FjRlpTUWVHMEgzLXhzbFVFTjVlWnplNlF6ZXpmdzFkUWFqcG5KRzlOVEkyM29uWUZTdTNKbGFPdkJwUWxuM2ZGSm9MUlpoOGtQSHpzWUxrb2dSUldLU3VVbzBrbHc?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 18:52:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 706
+    "_orig_id": 702
   },
   {
     "country": "캐나다",
@@ -1427,52 +1359,7 @@
       "밴쿠버 조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 707
-  },
-  {
-    "country": "캐나다",
-    "title": "[밴픽]연말 선물로 챙기는 저속노화··· 안티에이징 추천 4종 - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZzRSNnh2YzJlXzdqRWVvWGlJNTVaWmduSW5qTlluRXU5WGwtREZFaUdWMzRuZDE0Nnp0QnBOa2FRNXo1Tm5PY08wbzhHdFR3M3N1VlhWVnM1eXYzcHpxMEhteG9QdktpZnNoZk9RcjFxMnNRemxmTVBkaHpUQQ?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 18:19:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 708
-  },
-  {
-    "country": "캐나다",
-    "title": "사뽀로키친(화이트락) 에서 주방 핫푸드, 뎀뿌라 포지션 구인 합니다. - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53YXBpdHdJVktmUTlRTVRXc1RFM2tSOHZfcmtuYnJrWXl3QTlnYlVnMkg3bTlVejdNWFpreS1YUVQxMEYzM3k4ZU5DYUd0azhtV2Q5a0IzMHluemE5XzQ1RU1sMjdxdGJ6emhmcmNaMDVzVndITmc?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 22:59:46 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 709
-  },
-  {
-    "country": "캐나다",
-    "title": "(구인/노스밴/현금페이) 클로징 멤버를 구합니다. - 밴쿠버 조선일보",
-    "media": "밴쿠버 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00ajNZY296VS1IT2xCQzI0dks1SDBvWGZGZEh4MnRZajlfSnZyMjlFVHV4cGhEVFdTREM2NWVObEdvTkkyZjl3N3k1djB6TE9sWnBvN2N6a3llUFRiaTZ4QnhwZXprT0dqcWtpS1BfbHFsTmZTWXc?oc=5",
-    "pubDate": "Sat, 05 Dec 2026 21:29:00 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "밴쿠버 중앙일보",
-    "dup_media": [
-      "밴쿠버 조선일보"
-    ],
-    "dup_count": 1,
-    "_orig_id": 712
+    "_orig_id": 703
   },
   {
     "country": "캐나다",
@@ -1487,22 +1374,7 @@
       "조선일보"
     ],
     "dup_count": 1,
-    "_orig_id": 714
-  },
-  {
-    "country": "캐나다",
-    "title": "“Bedford Park” examines the burden of growing up Korean American in the United States - Northwest Asian Weekly",
-    "media": "Northwest Asian Weekly",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHd0QlMzWWozN1NJR25EMWJOdTBUNzZMSUFIQU1WWkpZUTdZeVZfS0g3NGVicjd5Q1BNSmpfaEx3Z0FNNHNnLVdYbkN5VWZEQ0lKWlJfUzJ1S2JIcDBwYk5wMXFpdWZvVHhsWFoyVmlFY0VGQnJNbUFKMnJ5MVJJcEVldmtoRUxrVWRCUkR6WlhEN1pZTXVib095WWprZVBaZXJPcXFRY0hSRjJGa2J0azNweVAwSk9fSlE?oc=5",
-    "pubDate": "Fri, 04 Dec 2026 19:50:11 GMT",
-    "old": false,
-    "date_unverified": false,
-    "feed_media": "캐나다 영문 광역",
-    "dup_media": [
-      "Northwest Asian Weekly"
-    ],
-    "dup_count": 1,
-    "_orig_id": 715
+    "_orig_id": 711
   },
   {
     "country": "캐나다",
@@ -1517,6 +1389,128 @@
       "Facebook"
     ],
     "dup_count": 1,
-    "_orig_id": 716
+    "_orig_id": 713
+  },
+  {
+    "country": "캐나다",
+    "title": "4th annual Korean-American Day returns to larger venue - WKOW",
+    "media": "WKOW",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcVRlRnpBR01YZ0NaeVU5c1Y1bnhuRjRrUGVOSDdqbG5xNnFQVUdYMUVWY2ZuYjlVVG81Qll4d196MGFfYlczci0teHUzZmhRaUg4TEdOSktiVlQ2eG1menNkbVh1MFlJSExFT2wyNTZacUk5MjNZVjViOUM0T0FpRk5lZEhRUHJCbmE4VXh4Qnl2MVR3cjM4VFZabnZ2aUdSWXA0X2ZUZEZQNmJLVkxQT0VIVGFkLXBEbWZoRk1CRGNpb0FzWnZxM21BUnBDZmRyT3liWUt2ZDZTUQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:15:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "WKOW"
+    ],
+    "dup_count": 1,
+    "_orig_id": 714
+  },
+  {
+    "country": "캐나다",
+    "title": "Michele Kang Named Only Korean-American on Sports Illustrated's 2026 Power List - 파이낸셜뉴스",
+    "media": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84dGNSUWoxNUUyejJzbXdKeG9xa3B0UGlyaHIxbWtEamt1SW40SjRmWU0wbmg5VHdWeU95OEtMZl9LSS1qdjBBX2V4MWZKTHpDRXp3X01UR3k?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 14:57:22 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "파이낸셜뉴스"
+    ],
+    "dup_count": 1,
+    "_orig_id": 717
+  },
+  {
+    "country": "캐나다",
+    "title": "Black Man Punches 2-Year-Old Korean-American Girl, Smiles as He Leaves New York Mall - 매일경제",
+    "media": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zeHpNUjVnRUg3bkc2SFl4UGlHNXdtX09YMzMtSWhSZTJZeGVncEdFb3Vla0FtaGpXM0p1NkgzaHlaMmViQU94S2RXQVlQcFUyV2c?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 09:12:37 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "매일경제",
+      "The Korea Daily"
+    ],
+    "dup_count": 2,
+    "_orig_id": 718
+  },
+  {
+    "country": "캐나다",
+    "title": "Donations for NYC sub violence victim Jacky Liang’s family reach $7.3m with South Korean community joining calls to combat anti-Asian violence and racism - Global Times",
+    "media": "Global Times",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LdWVDWmRXZi1Yd3YzUVhtdF92TWxJTG4tcG4xcXZ1MVZPZTltbGp5QXE5TUZJbHFyNW9wWW55MGFXN2RnV3Z5cXNwbFdISTRyS0t3NmluRjN0Znp1ZkZrMHZB?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 15:26:00 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "Global Times"
+    ],
+    "dup_count": 1,
+    "_orig_id": 719
+  },
+  {
+    "country": "캐나다",
+    "title": "Korean-American Former Prosecutor Targets NVIDIA CEO Jensen Huang - 조선일보",
+    "media": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMlQ0bWNvRzJvM3dtcVFHWkNLaXNQMWFwS09wb2pINUQ4dF9ZN1NxWklvMU9GRHpQTElEY1ptamROOUJkZ2R0QmNzVFdjN2ZXdWE2RXI4LUpJWGljemQ3bjdQaEFtdzAwVG1jQUI1OVhwU1MzZUxFUkNMa3VPajh2UGZINGw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 06:45:23 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "조선일보",
+      "매일경제"
+    ],
+    "dup_count": 2,
+    "_orig_id": 720
+  },
+  {
+    "country": "캐나다",
+    "title": "Korean-American U.S. Senator Andy Kim: 'Trump Administration Is Exploitative Toward South Korea' - 파이낸셜뉴스",
+    "media": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15NjZyN2xxOEhuS19EVUF5cFpHYzVOQUNaSjNCTkdDUVpCeEQ0Ymh1bThKdVJhTTBYWWZfcjZpSEVCWjBRT3MzWi1fcURWY2E5MUZLRWlDV0Q?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 03:45:28 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "파이낸셜뉴스"
+    ],
+    "dup_count": 1,
+    "_orig_id": 722
+  },
+  {
+    "country": "캐나다",
+    "title": "Korean-American Andy Kim: “U.S. Pursues Exploitative Policies Toward South Korea ... Urges South Korea to Invest While Hamstringing It With Tariffs” - 매일경제",
+    "media": "매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iaUJkd3lEbTFJZVhjQzRYc2laUWRxZWc3aHFUcXVNNkJXNjQwMmRZVDYyQ3psRnJiNEkza1BLMXRrY0wyYS1BQmVheDY3ZHc?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 06:37:12 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "매일경제"
+    ],
+    "dup_count": 1,
+    "_orig_id": 723
+  },
+  {
+    "country": "캐나다",
+    "title": "Korean-Americans Lead Anti-Asian Hate Efforts After Subway Assault - 조선일보",
+    "media": "조선일보",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHl2WTVFT2JiVWRJSjlVQWJqS25TRzNOLVd0emVOeEY3VEs0RDNKZENFYmR5S1Mtdk1wVno1WTQ2TUhneVg3SVBhN2ZLR2l0YklWWm5Wbm9xQXZGNFRabHZJVHB3OEU5YVBlSHlPZjMtdTRjdmNENnRoZDRqU3hxdy1BVE4?oc=5",
+    "pubDate": "Wed, 09 Dec 2026 19:32:21 GMT",
+    "old": false,
+    "date_unverified": false,
+    "feed_media": "캐나다 영문 광역",
+    "dup_media": [
+      "조선일보"
+    ],
+    "dup_count": 1,
+    "_orig_id": 727
   }
 ]

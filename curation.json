@@ -1,94 +1,86 @@
 [
   {
-    "id": 70,
+    "id": 77,
     "rank": 1,
     "desk": "주목",
+    "one_liner": "在日韓国人不屈の生きざま知って - 長崎新聞ホームページ / 長崎新聞ホームページ",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 80,
+    "rank": 1,
+    "desk": "리스트",
+    "one_liner": "[밴쿠버 조선일보][교민단신] 한인회 3·1절 기념행사 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 65,
+    "rank": 2,
+    "desk": "리스트",
     "one_liner": "在日韓国人不屈の生きざま知って 東京で張本勲さん追悼展 - 47NEWS / 47NEWS",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 75,
-    "rank": 1,
+    "id": 68,
+    "rank": 3,
+    "desk": "리스트",
+    "one_liner": "共生目指す音楽会に幕 在日コリアンと日本人が共演 福岡・桂川町で15回開催 出演者など高齢化で - 西日本新聞me / 西日本新聞me",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 70,
+    "rank": 4,
     "desk": "리스트",
     "one_liner": "ホテル宿泊、パスポート提示・通名記入求められた在日コリアン女性 神戸地裁「差別」 認定、和解成立 - Yahoo!ニュー / Yahoo!ニュース",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 32,
-    "rank": 2,
-    "desk": "리스트",
-    "one_liner": "770억 신화 이철호 대표 \"재외동포 셀럽과 글로벌 커머스 도약\" - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 79,
-    "rank": 3,
-    "desk": "리스트",
-    "one_liner": "川崎市、在日コリアン女性への差別投稿３９件の削除を要請 Ｘ社などに 時代の正体 差別禁止法を求めて - カナロコ / カナロコ",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 50,
-    "rank": 4,
-    "desk": "리스트",
-    "one_liner": "宿泊時に旅券提示求めたのは「差別」 在日韓国人客とホテル側が和解 [兵庫県] - 朝日新聞 / 朝日新聞",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 77,
+    "id": 66,
     "rank": 1,
-    "desk": "이관",
-    "one_liner": "宿泊時に旅券提示求めた対応は「差別」 在日コリアン女性とホテル側が和解 神戸地裁（神戸新聞NEXT） - Yahoo!ニ / Yahoo!ニュース",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 46,
-    "rank": 5,
-    "desk": "리스트",
-    "one_liner": "한인 여성 감독, UCLA 기록보관소 30년 작품 복원에 나선다 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 72,
-    "rank": 2,
-    "desk": "이관",
-    "one_liner": "共生目指す音楽会に幕 在日コリアンと日本人が共演 福岡・桂川町で15回開催 出演者など高齢化で - 西日本新聞me / 西日本新聞me",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 69,
-    "rank": 3,
     "desk": "이관",
     "one_liner": "ニューヨーク市警、韓国系の1歳女児を拳で殴った黒人の男を逮捕（中央日報日本語版） - Yahoo!ニュース / Yahoo!ニュース",
     "caution": "",
     "bundle_idea": ""
   },
   {
+    "id": 67,
+    "rank": 2,
+    "desk": "이관",
+    "one_liner": "『由煕』と『ホルモン』の間で在日コリアンの心を考える【寄稿】 : 社説・コラム - ハンギョレ新聞 / ハンギョレ新聞",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
     "id": 71,
+    "rank": 3,
+    "desk": "이관",
+    "one_liner": "ホテルの宿泊拒否は「差別」、在日韓国人の女性…運営会社と和解（読売新聞オンライン） - Yahoo!ニュース / Yahoo!ニュース",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 94,
     "rank": 4,
     "desk": "이관",
-    "one_liner": "在日韓国人への宿泊拒否を謝罪で和解 地裁「善意であっても差別」 - 毎日新聞 / 毎日新聞",
+    "one_liner": "Black Man Punches 2-Year-Old Korean-American Girl, Smiles as / 매일경제",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 78,
+    "id": 96,
     "rank": 5,
     "desk": "이관",
-    "one_liner": "在日韓国人女性に対し「日本名なら泊まれる」は差別 神戸地裁で異例の和解前文読み上げ（小川たまか） - エキスパート -  / Yahoo!ニュース",
+    "one_liner": "Korean-American Former Prosecutor Targets NVIDIA CEO Jensen  / 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 2,
+    "id": 4,
     "rank": 6,
     "desk": "이관",
     "one_liner": "골든글로브 후보 발표...'가능한 사랑' 4개 부문 지명 - 라디오코리아 / 라디오코리아",
@@ -96,15 +88,15 @@
     "bundle_idea": ""
   },
   {
-    "id": 16,
+    "id": 8,
     "rank": 7,
     "desk": "이관",
-    "one_liner": "코리아타운 410가구 아파트 대출 8,400만 달러($84 million), 12월 9일 만기…재융자 급히  / 라디오코리아",
+    "one_liner": "한국서 보낸 담배 119만 개비 압수…캠핑 랜턴·선풍기로 위장 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 51,
+    "id": 50,
     "rank": 8,
     "desk": "이관",
     "one_liner": "在日韓国人へのホテルの宿泊拒否は「差別」として和解が成立しました - やさしい朝日新聞 / やさしい朝日新聞",
@@ -112,50 +104,82 @@
     "bundle_idea": ""
   },
   {
-    "id": 73,
+    "id": 69,
     "rank": 9,
-    "desk": "이관",
-    "one_liner": "『由煕』と『ホルモン』の間で在日コリアンの心を考える【寄稿】 : 社説・コラム - ハンギョレ新聞 / ハンギョレ新聞",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 74,
-    "rank": 10,
     "desk": "이관",
     "one_liner": "「日本進出ノウハウを共有」Korea Startup Forum、東京で韓人起業家ネットワークを構築 - KORIT / KORIT",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 76,
-    "rank": 11,
+    "id": 72,
+    "rank": 10,
     "desk": "이관",
-    "one_liner": "ホテルの宿泊拒否は「差別」、在日韓国人の女性…運営会社と和解（読売新聞オンライン） - Yahoo!ニュース / Yahoo!ニュース",
+    "one_liner": "川崎市、在日コリアン女性への差別投稿３９件の削除を要請 Ｘ社などに 時代の正体 差別禁止法を求めて - カナロコ / カナロコ",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 97,
-    "rank": 12,
+    "id": 90,
+    "rank": 11,
     "desk": "이관",
     "one_liner": "Korean American Actor Daniel Dae Kim Condemns Subway Assault / 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 98,
+    "id": 91,
+    "rank": 12,
+    "desk": "이관",
+    "one_liner": "Manila Public Information Office. . WATCH: Courtesy Call of  / Facebook",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 92,
     "rank": 13,
     "desk": "이관",
-    "one_liner": "“Bedford Park” examines the burden of growing up Korean Amer / Northwest Asian Weekly",
+    "one_liner": "4th annual Korean-American Day returns to larger venue - WKO / WKOW",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 93,
+    "rank": 14,
+    "desk": "이관",
+    "one_liner": "Michele Kang Named Only Korean-American on Sports Illustrate / 파이낸셜뉴스",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 95,
+    "rank": 15,
+    "desk": "이관",
+    "one_liner": "Donations for NYC sub violence victim Jacky Liang’s family r / Global Times",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 97,
+    "rank": 16,
+    "desk": "이관",
+    "one_liner": "Korean-American U.S. Senator Andy Kim: 'Trump Administration / 파이낸셜뉴스",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 98,
+    "rank": 17,
+    "desk": "이관",
+    "one_liner": "Korean-American Andy Kim: “U.S. Pursues Exploitative Policie / 매일경제",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 99,
-    "rank": 14,
+    "rank": 18,
     "desk": "이관",
-    "one_liner": "Manila Public Information Office. . WATCH: Courtesy Call of  / Facebook",
+    "one_liner": "Korean-Americans Lead Anti-Asian Hate Efforts After Subway A / 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -163,23 +187,23 @@
     "id": 0,
     "rank": 1,
     "desk": "제외",
-    "one_liner": "LA카운티서 공금 900만 달러 횡령 의혹…시 매니저 직무 정지 - 라디오코리아 / 라디오코리아",
+    "one_liner": "AI 열풍에 용접공·전기공 몸값 급등 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 1,
+    "id": 2,
     "rank": 2,
     "desk": "제외",
-    "one_liner": "미 증시 하루 23시간 거래 시대 개막…주 5일 야간 거래 가능 - 라디오코리아 / 라디오코리아",
+    "one_liner": "\"하나, 둘, 셋!\"…홋카이도 눈길에 빠진 차 들어 올린 부산 사나이들 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 4,
+    "id": 3,
     "rank": 3,
     "desk": "제외",
-    "one_liner": "연세대 남가주 동문회 창립 61주년…강형석 신임 회장 취임 - 라디오코리아 / 라디오코리아",
+    "one_liner": "미 증시 하루 23시간 거래 시대 개막…주 5일 야간 거래 가능 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
@@ -187,108 +211,116 @@
     "id": 5,
     "rank": 4,
     "desk": "제외",
-    "one_liner": "카스테이크 매립장 악취에 카운티 임시 대피소 개소…주 비상사태 선포 촉구 - 라디오코리아 / 라디오코리아",
+    "one_liner": "연말 여행 떠난다면 23일 오후 피해야…항공권 700달러 넘을 수도 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 7,
+    "id": 6,
     "rank": 5,
+    "desk": "제외",
+    "one_liner": "아마존서 2천 400만 달러 빼돌린 남가주 전 직원 유죄 인정 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 9,
+    "rank": 6,
+    "desk": "제외",
+    "one_liner": "글렌데일서 메트로링크 열차에 치여 2명 숨져 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 10,
+    "rank": 19,
+    "desk": "이관",
+    "one_liner": "李대통령 \"바가지 씌우다 망해\"…광장시장 상인 \"굉장히 송구\" - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 12,
+    "rank": 7,
     "desk": "제외",
     "one_liner": "LA 카운티 강풍주의보...최대 시속 50마일 돌풍 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 8,
-    "rank": 6,
+    "id": 15,
+    "rank": 8,
+    "desk": "제외",
+    "one_liner": "조윤희도 이혼 가정이었다..가정사 고백 \"父 이야기할 때 눈치..딸에게는 그러기 싫어\" - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 18,
+    "rank": 9,
+    "desk": "제외",
+    "one_liner": "연세대 남가주 동문회 창립 61주년…강형석 신임 회장 취임 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 22,
+    "rank": 10,
+    "desk": "제외",
+    "one_liner": "라구나 우즈 총격, '살해 후 자살'로 수사 — 여성 피해자 신원 공개 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 26,
+    "rank": 11,
+    "desk": "제외",
+    "one_liner": "카스테이크 매립장 악취에 카운티 임시 대피소 개소…주 비상사태 선포 촉구 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 27,
+    "rank": 12,
+    "desk": "제외",
+    "one_liner": "뉴욕 지하철 집단 폭행 사망 사건에 아시안 사회 분노 확산…수천 명 거리로 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 29,
+    "rank": 13,
+    "desk": "제외",
+    "one_liner": "영어 못하면 위험한 운전사?…트럼프 정부, 트럭 면허 단속으로 5천여 명 체포 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 30,
+    "rank": 14,
     "desk": "제외",
     "one_liner": "캘리포니아, 내년부터 8~15세 부스터 시트 5단계 확인 의무 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 9,
-    "rank": 7,
-    "desk": "제외",
-    "one_liner": "연방정부, UCLA 등 28개 대학 기숙사 인종차별 의혹 조사 착수 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 10,
-    "rank": 8,
-    "desk": "제외",
-    "one_liner": "로스코스 치킨 앤 와플스, 파산 절차 속 전 매장 중단…창업주 10월 챕터7 신청·관재인 매각 추진 - 라디 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 11,
-    "rank": 9,
-    "desk": "제외",
-    "one_liner": "LA 명물 '로스코', 50년 만에 전 매장 영업 중단 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 12,
-    "rank": 10,
-    "desk": "제외",
-    "one_liner": "산불 피해자 보험금, 깎인 내역 공개해야…페레즈 상원의원 SB 22 발의 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 13,
-    "rank": 11,
-    "desk": "제외",
-    "one_liner": "전도연, LA비평가협회 주연상 수상…이창동 '가능한 사랑' 작품상까지 3관왕 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 17,
-    "rank": 12,
-    "desk": "제외",
-    "one_liner": "찾아가는 이 없는 사망자 2천277명...LA서 합동 안장식 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 18,
-    "rank": 13,
-    "desk": "제외",
-    "one_liner": "연말 팟럭 파티, 어떤 음식 가져가야 할까?…피해야 할 음식과 에티켓 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 19,
-    "rank": 14,
-    "desk": "제외",
-    "one_liner": "역대 최강 엘니뇨, 내년 3월까지 지속 전망…남가주 폭우 우려 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 20,
+    "id": 31,
     "rank": 15,
     "desk": "제외",
-    "one_liner": "연말 보내는 데 1천 달러 넘게 든다…선물값만 591달러 - 라디오코리아 / 라디오코리아",
+    "one_liner": "H-1B 배우자 노동허가 없애고 벌금 $250,000까지…하원 법안 발의 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 23,
+    "id": 34,
     "rank": 16,
     "desk": "제외",
-    "one_liner": "치즈스테이크 먹고 사망…진드기 매개 육류 알레르기 우려 - 라디오코리아 / 라디오코리아",
+    "one_liner": "LA 소방국 직원, 성폭행 목적 납치 혐의 체포 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 25,
+    "id": 35,
     "rank": 17,
     "desk": "제외",
     "one_liner": "젠슨 황 상원 청문회서 여야 집중 추궁…엔비디아 관련 조사 확대 - 라디오코리아 / 라디오코리아",
@@ -296,55 +328,55 @@
     "bundle_idea": ""
   },
   {
-    "id": 26,
+    "id": 37,
     "rank": 18,
     "desk": "제외",
-    "one_liner": "영어 못하면 위험한 운전사?…트럼프 정부, 트럭 면허 단속으로 5천여 명 체포 - 라디오코리아 / 라디오코리아",
+    "one_liner": "치즈스테이크 먹고 사망…진드기 매개 육류 알레르기 우려 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 27,
+    "id": 38,
     "rank": 19,
     "desk": "제외",
-    "one_liner": "與, 8일 의원총회서 曺탄핵안 논의…9일 본회의 보고 가능성(종합) - 라디오코리아 / 라디오코리아",
+    "one_liner": "사우스 LA서 ICE 요원 발차기 폭행…요원 의식 잃어 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 28,
+    "id": 39,
     "rank": 20,
-    "desk": "제외",
-    "one_liner": "\"산타 지금 어디쯤?\"...NORAD, 올해도 추적 작전 돌입 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 30,
-    "rank": 21,
     "desk": "제외",
     "one_liner": "테슬라·스페이스X 합병 협상 결렬…테슬라 주가 8% 이상 급락 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 35,
+    "id": 40,
+    "rank": 21,
+    "desk": "제외",
+    "one_liner": "LA 벨에어 8천 800만 달러 대저택에 절도범 침입...3명 체포 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 42,
     "rank": 22,
     "desk": "제외",
-    "one_liner": "헤지펀드들, AI 시장 혼란 커질 것 대비해 장기옵션 베팅 늘려 - 라디오코리아 / 라디오코리아",
+    "one_liner": "찾아가는 이 없는 사망자 2천277명...LA서 합동 안장식 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 36,
+    "id": 43,
     "rank": 23,
     "desk": "제외",
-    "one_liner": "뉴욕 지하철 집단 폭행 사망 사건에 아시안 사회 분노 확산…수천 명 거리로 - 라디오코리아 / 라디오코리아",
+    "one_liner": "LA 명물 '로스코', 50년 만에 전 매장 영업 중단 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 38,
+    "id": 44,
     "rank": 24,
     "desk": "제외",
     "one_liner": "트럼프, 공무원 입단속까지…자신의 의혹은 놔두고 내부고발 통제 논란 - 라디오코리아 / 라디오코리아",
@@ -352,32 +384,8 @@
     "bundle_idea": ""
   },
   {
-    "id": 39,
-    "rank": 25,
-    "desk": "제외",
-    "one_liner": "벤투라 카운티 폭풍 사망자 2명 확인 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 40,
-    "rank": 26,
-    "desk": "제외",
-    "one_liner": "행콕파크 고급 아파트 보안 부재…담장 넘은 침입자에 주민들 \"더는 못 참겠다\" - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 41,
-    "rank": 27,
-    "desk": "제외",
-    "one_liner": "남가주 내륙 영하권 추위…OC 해안가 침수 위험까지 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
     "id": 45,
-    "rank": 28,
+    "rank": 25,
     "desk": "제외",
     "one_liner": "LA 고급 주택가서 잇단 침입 범죄…잠자던 주민 폭행당해 - 라디오코리아 / 라디오코리아",
     "caution": "",
@@ -385,161 +393,185 @@
   },
   {
     "id": 47,
-    "rank": 29,
+    "rank": 26,
     "desk": "제외",
-    "one_liner": "법제처 \"공소청·중수청법 신속 심사\" 직원 등 특별 포상 - 라디오코리아 / 라디오코리아",
+    "one_liner": "뉴욕 지하철서 숨진 중국인 요리사…켄 정 등 아시아계 연대, 모금 710만 달러 넘어 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 48,
-    "rank": 30,
+    "rank": 27,
     "desk": "제외",
-    "one_liner": "오세훈, 상하이 임시정부 청사 방문…\"숭고한 희생 마음에 새겨\" - 라디오코리아 / 라디오코리아",
+    "one_liner": "전도연, LA비평가협회 주연상 수상…이창동 '가능한 사랑' 작품상까지 3관왕 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 49,
-    "rank": 31,
+    "rank": 28,
     "desk": "제외",
-    "one_liner": "엔비디아 젠슨 황 범죄 증거 없다…연방 법무부, 청문회 후 입장 밝혀 - 라디오코리아 / 라디오코리아",
+    "one_liner": "연말 보내는 데 1천 달러 넘게 든다…선물값만 591달러 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 52,
-    "rank": 32,
+    "id": 51,
+    "rank": 29,
     "desk": "제외",
     "one_liner": "多知川節子 - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 53,
-    "rank": 33,
+    "id": 52,
+    "rank": 30,
     "desk": "제외",
     "one_liner": "どうなる、御影駅の高架下の商店街 100年超の歴史 訴訟の行方は [兵庫県] - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 54,
-    "rank": 34,
+    "id": 53,
+    "rank": 31,
     "desk": "제외",
     "one_liner": "都構想実現で大阪市はなくなる？ 特別区への再編に課題も 要点解説 - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 55,
-    "rank": 35,
+    "id": 54,
+    "rank": 32,
     "desk": "제외",
     "one_liner": "6歳児暴行死・遺棄事件 被告の叔父に懲役30年求刑 検察が裁判で [兵庫県] - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 56,
-    "rank": 36,
+    "id": 55,
+    "rank": 33,
     "desk": "제외",
     "one_liner": "チャン・チェンの新境地、台湾金馬奨3冠に輝く『lucky lu / ラッキー・ルー』2月公開決定 - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 57,
-    "rank": 37,
-    "desk": "제외",
-    "one_liner": "文筆家・伊藤亜和さんの大切な本 もうびびらない あの頃より強く - 好書好日 / 好書好日",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 58,
-    "rank": 38,
+    "id": 56,
+    "rank": 34,
     "desk": "제외",
     "one_liner": "滋賀県で「おもしろ・おかしい野菜の写真展」を開催しています - やさしい朝日新聞 / やさしい朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 59,
-    "rank": 39,
+    "id": 57,
+    "rank": 35,
     "desk": "제외",
     "one_liner": "愛知県の夜間中学で外国人生徒が日本で働くためのルールを学びました - やさしい朝日新聞 / やさしい朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 60,
-    "rank": 40,
+    "id": 58,
+    "rank": 36,
     "desk": "제외",
-    "one_liner": "子どものネット利用、保護者の関わり方は？ 有識者会議の骨子を解説 [SNS] - 朝日新聞 / 朝日新聞",
+    "one_liner": "多文化共生や人権教育、学校のあり方を考えるフォーラムが大阪でありました - やさしい朝日新聞 / やさしい朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 62,
-    "rank": 41,
+    "id": 59,
+    "rank": 37,
     "desk": "제외",
     "one_liner": "子どものSNS、事業者に年齢確認を義務付け 一律制限は盛り込まず [SNS] - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 63,
-    "rank": 42,
+    "id": 60,
+    "rank": 38,
+    "desk": "제외",
+    "one_liner": "子どものネット利用、保護者の関わり方は？ 有識者会議の骨子を解説 [SNS] - 朝日新聞 / 朝日新聞",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 61,
+    "rank": 39,
     "desk": "제외",
     "one_liner": "MAGA 【朝ポキ】朝日新聞のポッドキャスト・インターネットラジオ配信 - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 64,
-    "rank": 43,
-    "desk": "제외",
-    "one_liner": "「レストラン運営学ぶ」インターンで来日したら皿洗い 女性が提訴へ [大阪府] - 朝日新聞 / 朝日新聞",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 65,
-    "rank": 44,
+    "id": 62,
+    "rank": 40,
     "desk": "제외",
     "one_liner": "インターンで来日したのに皿洗い ベトナム人女性が仲介企業など提訴 [大阪府] [外国人政策 高市早苗総理 自民党] -  / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 66,
-    "rank": 45,
+    "id": 63,
+    "rank": 41,
     "desk": "제외",
     "one_liner": "首里城 - 朝日新聞 / 朝日新聞",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 67,
+    "id": 64,
+    "rank": 42,
+    "desk": "제외",
+    "one_liner": "王さん「競い合うことができて本当に幸せ」と大打者を悼む 張本勲さんお別れの会 - 産経ニュース / 産経ニュース",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 73,
+    "rank": 43,
+    "desk": "제외",
+    "one_liner": "2歳の韓国系女児、顔を拳で「ドン」…黒人男性は立ち去り際に「ニヤリ」 - 매일경제 / 매일경제",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 74,
+    "rank": 44,
+    "desk": "제외",
+    "one_liner": "【下赤塚】リニューアルオープンした韓国系デザートカフェ「MIJI CAFE」に行ってきた！ - いたばしTIMES / いたばしTIMES",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 75,
+    "rank": 45,
+    "desk": "제외",
+    "one_liner": "米国の大物を追及してきた韓国系元検事…ジェンスン・フアンにもメスを入れるのか - 매일경제 / 매일경제",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 76,
     "rank": 46,
     "desk": "제외",
-    "one_liner": "「差別意識なくても結果的に差別に」 ホテル宿泊拒否で差別認定 神戸地裁 - 産経ニュース / 産経ニュース",
+    "one_liner": "韓国系アンディ・キム「米国は韓国に搾取的政策を展開…投資を求めながら関税で足かせ」 - 매일경제 / 매일경제",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 68,
+    "id": 78,
     "rank": 47,
     "desk": "제외",
-    "one_liner": "【Z世代向けトレンド調査（2026年下半期）】グルメやアイドルなどのトレンドは？これから流行るのは「bump」「ピックル / 産経ニュース",
+    "one_liner": "アジア系憎悪に立ち向かう韓国系米国人…125ドル「愛のカルビ」完売 - 조선일보 / 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 80,
+    "id": 79,
     "rank": 48,
     "desk": "제외",
-    "one_liner": "12월 8일 단체 및 봉사단체 소식 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "クオモ氏辞任に追い込んだ韓国系元連邦検事、今度はジェンスン・フアン氏に照準 - 조선일보 / 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -547,7 +579,7 @@
     "id": 81,
     "rank": 49,
     "desk": "제외",
-    "one_liner": "[밴쿠버 조선일보]밴쿠버시 재산세 10.5% 인상 추진 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "[밴쿠버 조선일보]간 큰 절도범들, 룰루레몬서 10만 달러 상당 물품 훔쳐 | 밴쿠버 뉴스 - 밴쿠버 조선일 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -555,23 +587,23 @@
     "id": 82,
     "rank": 50,
     "desk": "제외",
-    "one_liner": "[밴쿠버 조선일보]치매를 앓은 어머니를 바라보며 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 83,
-    "rank": 51,
-    "desk": "제외",
-    "one_liner": "[밴쿠버 조선일보]반려의 의미를 생각하며 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "12월 8일 단체 및 봉사단체 소식 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 84,
+    "rank": 51,
+    "desk": "제외",
+    "one_liner": "우주를 보는 ‘눈‘ 100배 커졌다 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 85,
     "rank": 52,
     "desk": "제외",
-    "one_liner": "자동차 매매 > 2017 BMW X3 AWD 4dr xDrive28i - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "사고팔고 > 중고 Yamaha Clarinet (클라리넷) 악기 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -579,7 +611,7 @@
     "id": 86,
     "rank": 53,
     "desk": "제외",
-    "one_liner": "메트로 밴쿠버 부동산 현황 11월 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "[밴쿠버 조선일보] 위험관리도 운용의 일부입니다 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -587,7 +619,7 @@
     "id": 87,
     "rank": 54,
     "desk": "제외",
-    "one_liner": "[밴쿠버 조선일보]암울한 시장 | 밴쿠버 뉴스 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
+    "one_liner": "[밴쿠버 조선일보]2027 캐나다 학생비자 40만3000건, 유학생 감축 기조 속 주별 배정은 동결 | 밴쿠 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
@@ -595,207 +627,175 @@
     "id": 88,
     "rank": 55,
     "desk": "제외",
-    "one_liner": "BC주 학자금 대출 지급 차질··· 공립대 학생들도 영향 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 90,
-    "rank": 56,
-    "desk": "제외",
     "one_liner": "학원/튜터 > [초등 영어 과외] UBC TESL 석사과정·10년 이상 영어교사 경력｜Novel Study  / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 92,
-    "rank": 57,
-    "desk": "제외",
-    "one_liner": "[쿠쿠캐나다/동서전자] 쿠쿠밥솥 동서전자에서 인재를 모십니다(기술, 판매, 배송 및 창고관리) - 밴쿠버 조 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 93,
-    "rank": 58,
+    "id": 89,
+    "rank": 56,
     "desk": "제외",
     "one_liner": "학원/튜터 > 수학의 시작- IQ Sem(주산과 수학을 동시에,무료 트라이얼 수업) - 밴쿠버 조선일보 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 94,
+    "id": 19,
+    "rank": 57,
+    "desk": "제외",
+    "one_liner": "한인 여성 감독, UCLA 기록보관소 30년 작품 복원에 나선다 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 1,
+    "rank": 58,
+    "desk": "제외",
+    "one_liner": "포스트 시리얼 22종 리콜…질식 위험 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 7,
     "rank": 59,
-    "desk": "제외",
-    "one_liner": "[밴픽]연말 선물로 챙기는 저속노화··· 안티에이징 추천 4종 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 14,
-    "rank": 60,
-    "desk": "제외",
-    "one_liner": "토랜스 방위업체 하드리안, 의회 조사 대상에…트럼프 주니어 투자사 관련 자료 제출 요구 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 3,
-    "rank": 61,
     "desk": "제외",
     "one_liner": "AI 시대의 역설...'소통' 못하면 취업 어렵다 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 6,
-    "rank": 62,
+    "id": 11,
+    "rank": 60,
     "desk": "제외",
-    "one_liner": "엘리뇨, 해안가 집 값에 영향 - 라디오코리아 / 라디오코리아",
+    "one_liner": "OC 물에 빠진 18개월 아기…뇌사 검사 놓고 갈등 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 15,
+    "id": 13,
+    "rank": 61,
+    "desk": "제외",
+    "one_liner": "마그네슘 수면 개선 효과…과학적 근거 부족 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 14,
+    "rank": 62,
+    "desk": "제외",
+    "one_liner": "식당서 날아든 총탄에 하반신 마비...19세 청년 재활 중 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 16,
     "rank": 63,
+    "desk": "제외",
+    "one_liner": "플러튼 'Food4Less' 폐점…H마트 입점 가능성에 한인사회 관심 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 17,
+    "rank": 64,
     "desk": "제외",
     "one_liner": "다이아몬드바 수도관 파열 후폭풍…식수 끓여 마셔야, 학교·식당도 영향 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 21,
-    "rank": 64,
+    "id": 20,
+    "rank": 65,
     "desk": "제외",
-    "one_liner": "'손흥민 침묵'...LAFC, MLS컵 플레이오프 탈락 - 라디오코리아 / 라디오코리아",
+    "one_liner": "한인교통위반자학교 A A TRAFFICSCHOOL - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 22,
-    "rank": 65,
+    "id": 21,
+    "rank": 66,
     "desk": "제외",
-    "one_liner": "13세 소년 자살까지 유도...독일 의대생 징역 9년 6개월 - 라디오코리아 / 라디오코리아",
+    "one_liner": "KYCC, 제33회 홀리데이 카니발 자원봉사자 모집 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 23,
+    "rank": 67,
+    "desk": "제외",
+    "one_liner": "12월 5일 모닝 뉴스 헤드라인 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 24,
-    "rank": 66,
-    "desk": "제외",
-    "one_liner": "EB-5 투자이민 지역센터 프로그램, 2032년까지 연장 법안 발의 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 29,
-    "rank": 67,
-    "desk": "제외",
-    "one_liner": "오늘의 증권소식(12월 4일) - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 31,
     "rank": 68,
     "desk": "제외",
-    "one_liner": "UCLA·USC 풋볼 플레이오프 동반 탈락…남가주 대학 모두 고배 - 라디오코리아 / 라디오코리아",
+    "one_liner": "뉴욕 지하철 참변…한국계 스타들 기부에 중화권도 감동 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 25,
+    "rank": 69,
+    "desk": "제외",
+    "one_liner": "남가주 폭우에 노숙자 지원 요청 쇄도.. 전화 연결에만 최대 5시간 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 28,
+    "rank": 70,
+    "desk": "제외",
+    "one_liner": "미국 배달앱, 한국과 어떻게 다른가 — 수수료부터 팁까지 비교 정리 - 라디오코리아 / 라디오코리아",
+    "caution": "",
+    "bundle_idea": ""
+  },
+  {
+    "id": 32,
+    "rank": 71,
+    "desk": "제외",
+    "one_liner": "오늘의 증권소식(12월 7일) - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
     "id": 33,
-    "rank": 69,
-    "desk": "제외",
-    "one_liner": "내년 1월부터 적용되는 신규 법안 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 34,
-    "rank": 70,
-    "desk": "제외",
-    "one_liner": "병원 청구서, 왜 병원마다 다를까 — 보험 있는 사람과 없는 사람 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 37,
-    "rank": 71,
-    "desk": "제외",
-    "one_liner": "CA 주 개표 빨라져.. 선거국, 개표 속도 개선에 지속적인 지원 필요해 - 라디오코리아 / 라디오코리아",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 42,
     "rank": 72,
     "desk": "제외",
-    "one_liner": "다이아몬드바 상수도관 파열… 대형 싱크홀 발생 - 라디오코리아 / 라디오코리아",
+    "one_liner": "미 이민개혁 다시 시동…불체자 구제안 탄력받나 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 43,
+    "id": 36,
     "rank": 73,
     "desk": "제외",
-    "one_liner": "이롬 황성주 생식, ‘해밀리헬스’로 새 출발…홍삼젤리 출시 - 라디오코리아 / 라디오코리아",
+    "one_liner": "LA 저소득층 주민 — 대중교통 90일 무료 + 이후 매달 20회 무료 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 44,
+    "id": 41,
     "rank": 74,
     "desk": "제외",
-    "one_liner": "전도연, ‘가능한 사랑’ 제 32회 트리틱스 초이스 어워드 여우 주연상 후보 올라 - 라디오코리아 / 라디오코리아",
+    "one_liner": "맨하탄 비치 인근서 또다시, 규모 3.7 지진 발생 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 61,
+    "id": 46,
     "rank": 75,
     "desk": "제외",
-    "one_liner": "〈きょう34歳〉BTS・JIN、初のファンコンサートツアー完走！ 世界中のARMYが目撃した挑戦「#RUNSEOKJIN / AERA DIGITAL",
+    "one_liner": "토랜스 피자집 돌진 사고…어린 딸과 함께 있던 아버지 중태 - 라디오코리아 / 라디오코리아",
     "caution": "",
     "bundle_idea": ""
   },
   {
-    "id": 85,
+    "id": 83,
     "rank": 76,
     "desk": "제외",
     "one_liner": "밴조선 부동산 - 밴쿠버 조선일보 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 89,
-    "rank": 77,
-    "desk": "제외",
-    "one_liner": "[강사 모집] 학생과 함께 성장할 선생님을 찾습니다 | JM Education Langley - 밴쿠버 조선 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 91,
-    "rank": 78,
-    "desk": "제외",
-    "one_liner": "학원/튜터 > [현직 IB 수학교사] ✏️9학년 경시대회반 · ✏️Pre-Calc반 · ✏️IB반 모집 -  / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 95,
-    "rank": 79,
-    "desk": "제외",
-    "one_liner": "사뽀로키친(화이트락) 에서 주방 핫푸드, 뎀뿌라 포지션 구인 합니다. - 밴쿠버 조선일보 / 밴쿠버 조선일보",
-    "caution": "",
-    "bundle_idea": ""
-  },
-  {
-    "id": 96,
-    "rank": 80,
-    "desk": "제외",
-    "one_liner": "(구인/노스밴/현금페이) 클로징 멤버를 구합니다. - 밴쿠버 조선일보 / 밴쿠버 조선일보",
     "caution": "",
     "bundle_idea": ""
   }
